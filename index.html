@@ -30,14 +30,15 @@
     <div class="brand">
       <div class="brand-icon">2</div>
       <div>
-        <h1>PoE 2 1.0 Build Forge</h1>
-        <div class="sub">Official 1.0.0 Tree (4,987 Nodes) • Live 1.0 Gems • Dual Weapon Set & Unlock-Constraint Validator</div>
+        <h1>PoE 2 1.0 Build Forge <span class="ver-badge">v1.1</span></h1>
+        <div class="sub">Official 1.0.0 Tree (4,987 Nodes) • 7 Curated 1.0 Starters • Scrubber, Click-to-Edit &amp; Share Links</div>
       </div>
     </div>
     <div class="topbar-actions">
       <button class="btn btn-primary" id="btnDownloadBuild">Download .build</button>
       <button class="btn btn-emerald" id="btnDownloadGuide">Download .md Guide</button>
-      <button class="btn" id="btnCopyJson">Copy .build JSON</button>
+      <button class="btn" id="btnShareLink">Copy Share Link</button>
+      <button class="btn" id="btnCopyJson">Copy JSON</button>
     </div>
   </header>
 
@@ -52,7 +53,8 @@
 
       <!-- TAB 1: CURATED 1.0 PRESETS -->
       <div class="tab-body active" id="tab-presets">
-        <p class="helper">Pick a curated <strong>PoE 2 1.0</strong> build below — every passive is numbered <code>#1</code>–<code>#123</code> with DEX/INT/STR choices, dual Weapon Set splits, and verified 1.0 Tier II–V supports. Click any notable on the right-hand tree canvas to customize!</p>
+        <p class="helper">Pick a curated <strong>PoE 2 1.0</strong> starter below — every passive is numbered <code>#1</code>–<code>#123</code> with DEX/INT/STR choices and verified 1.0 supports. Always visit the linked creators for deeper gameplay &amp; endgame advice!</p>
+        <div class="filter-pills" id="classFilters"></div>
         <div id="presetList" style="display:flex;flex-direction:column;gap:10px;"></div>
       </div>
 
@@ -127,9 +129,13 @@
       <!-- Validation & Stats Summary -->
       <section class="val-card">
         <div class="val-header">
-          <div class="val-title" id="activeBuildName">Loading build...</div>
+          <div class="val-title-wrap">
+            <div class="val-title" id="activeBuildName">Loading build...</div>
+            <button class="btn btn-sm btn-warn" id="btnResetPreset" style="display:none;">Reset Custom Edits</button>
+          </div>
           <div class="pills" id="valPills"></div>
         </div>
+        <div class="creator-banner" id="creatorBanner" style="display:none;"></div>
         <ul class="msg-list err" id="valErrors" style="display:none;"></ul>
         <ul class="msg-list warn" id="valWarnings" style="display:none;"></ul>
       </section>
@@ -147,9 +153,25 @@
           <span class="leg-item"><span class="dot" style="background:var(--emerald)"></span>Weapon Set I</span>
           <span class="leg-item"><span class="dot" style="background:var(--violet)"></span>Weapon Set II</span>
           <span class="leg-item"><span class="dot" style="background:var(--amber)"></span>Ascendancy</span>
-          <span class="leg-item" style="color:#cbd5e1;">Tip: Hover nodes for #1–#123 notes • Scroll to zoom • Drag to pan</span>
+          <span class="leg-item" style="color:#cbd5e1;">Tip: Hover for #1–#123 notes • Click any Notable/Keystone/Jewel to add or remove!</span>
         </div>
         <div class="tooltip" id="treeTooltip"></div>
+      </section>
+
+      <!-- Act / Point Progression Scrubber -->
+      <section class="scrubber-bar">
+        <div class="scrubber-top">
+          <span class="scrubber-label" id="scrubberLabel">Progression Preview: Step #123 / #123 (Full Lv 100)</span>
+          <div class="scrubber-presets" id="scrubberPresets">
+            <button class="btn btn-xs" data-step="15">Act 1 (#15)</button>
+            <button class="btn btn-xs" data-step="34">Act 2 (#34)</button>
+            <button class="btn btn-xs" data-step="56">Act 3 (#56)</button>
+            <button class="btn btn-xs" data-step="77">Act 4–5 (#77)</button>
+            <button class="btn btn-xs" data-step="97">Early Maps (#97)</button>
+            <button class="btn btn-xs active" data-step="999">Full Build</button>
+          </div>
+        </div>
+        <input type="range" id="pointScrubber" min="1" max="123" value="123" />
       </section>
 
       <!-- Detail Sub-Tabs -->
@@ -192,7 +214,9 @@
       </section>
 
       <footer class="site-footer">
-        Free community tool built for <strong>Path of Exile 2 (v1.0.0 — Conquerors of Wraeclast)</strong> using GGG's official passive tree export. Not affiliated with or endorsed by Grinding Gear Games.
+        Free open-source tool built for <strong>Path of Exile 2 (v1.0.0 — Conquerors of Wraeclast)</strong> using GGG's official passive tree export. Not affiliated with or endorsed by Grinding Gear Games.
+        <span class="footer-sep">•</span>
+        <a href="https://github.com/brockoly08/poe2-build-forge/issues" target="_blank" rel="noopener noreferrer">Submit a 1.0 Build or Request Creator Credit / Updates ↗</a>
       </footer>
     </main>
   </div>

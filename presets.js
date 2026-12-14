@@ -5,8 +5,17 @@ window.POE2_PRESETS_1_0 = [
         "name":  "1.0 Pathfinder Bow Poison (Gas Arrow + Acidic Concoction)",
         "className":  "Ranger",
         "ascendancy":  "Ranger3",
-        "playstyle":  "Low-Button Poison DoT • 1-Button Clear / 2-3 Button Boss",
-        "description":  "<bold>{PoE 2 1.0.0 Low-Button DoT Pathfinder: Poisonburst Arrow + Gas Arrow + Acidic Concoction}\nâ€¢ Full Lv 1-100 tree: 109 Shared + 14 Weapon Set I / 14 Weapon Set II = 123 active pts per set (99 level-ups + 24 campaign Book pts!)\nâ€¢ Boss Pre-Stack Opener: 3x Toxic Growth (12 pustules) -> Gas Arrow (pops all 12 = instant 8 stacks!) -> 1x Acidic Concoction (converts ALL 8 into infinite Necrotic Poison + +240% Gas Cloud!)\nâ€¢ Budget BiS Uniques: Slivertongue (early maps, built-in Fork/Leech) + Ryslatha's Coil (~1 Exalt BiS belt, buffed in 1.0!) + Courtesan Mannan's Rune of Cruelty in Gloves!\nâ€¢ Campaign Act Bonuses: Charm Charges / Stun Threshold, Resistances (Halls of the Dead), Life Recovery (Abandoned Prison), Ele Res -> Global Armour/Evasion/ES (Act 5/Interlude).\nâ€¢ NOTE: Viridi's Boon (#51) unlocks in the center after taking BOTH Spring Forest (#47) AND Autumn Forest (#50)!",
+        "playstyle":  "Low-Button Poison DoT • 1-Button Clear / 2–3 Button Boss",
+        "creator":  {
+                        "name":  "Path of Evening",
+                        "handle":  "@PathofEvening",
+                        "youtube":  "https://www.youtube.com/@PathofEvening",
+                        "guide":  "https://mobalytics.gg/poe-2/builds/poisonburst-arrow-pathfinder-leveling",
+                        "note":  "Bow Poison tech & 1.0 gear upgrades inspired by Path of Evening; expanded with live 1.0 Acidic Concoction & dual Weapon Set swaps."
+                    },
+        "author":  "Build Forge 1.0 (Poison Bow tech inspired by Path of Evening)",
+        "link":  "https://www.youtube.com/@PathofEvening",
+        "description":  "<bold>{PoE 2 1.0.0 Low-Button DoT Pathfinder: Poisonburst Arrow + Gas Arrow + Acidic Concoction}\n• Full Lv 1-100 tree: 109 Shared + 14 Weapon Set I / 14 Weapon Set II = 123 active pts per set (99 level-ups + 24 campaign Book pts!)\n• Boss Pre-Stack Opener: 3x Toxic Growth (12 pustules) -> Gas Arrow (pops all 12 = instant 8 stacks!) -> 1x Acidic Concoction (converts ALL 8 into infinite Necrotic Poison + +240% Gas Cloud!)\n• Budget BiS Uniques: Slivertongue (early maps, built-in Fork/Leech) + Ryslatha's Coil (~1 Exalt BiS belt, buffed in 1.0!) + Courtesan Mannan's Rune of Cruelty in Gloves!\n• Campaign Act Bonuses: Charm Charges / Stun Threshold, Resistances (Halls of the Dead), Life Recovery (Abandoned Prison), Ele Res -> Global Armour/Evasion/ES (Act 5/Interlude).\n• NOTE: Viridi's Boon (#51) unlocks in the center after taking BOTH Spring Forest (#47) AND Autumn Forest (#50)!",
         "keywords":  [
                          "Poison",
                          "Bow",
@@ -24,7 +33,7 @@ window.POE2_PRESETS_1_0 = [
         "exactPassives":  [
                               {
                                   "id":  "projectiles15",
-                                  "note":  "<green>{#1 (Act 1)} Projectile Damage +10%. Best opening point â€” scales Poisonburst Arrow immediately."
+                                  "note":  "<green>{#1 (Act 1)} Projectile Damage +10%. Best opening point — scales Poisonburst Arrow immediately."
                               },
                               {
                                   "id":  "projectiles22",
@@ -32,7 +41,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "projectiles8",
-                                  "note":  "<green>{#3 (Act 1)} Projectile Damage +8% â€” pushes straight through damage instead of attribute highway."
+                                  "note":  "<green>{#3 (Act 1)} Projectile Damage +8% — pushes straight through damage instead of attribute highway."
                               },
                               {
                                   "id":  "projectiles14",
@@ -40,7 +49,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "ranger_huntress_notable2",
-                                  "note":  "<bold>{#5 (Act 1) â€” HONED INSTINCTS:} +10% Proj Speed, +6% Attack Speed, +10 DEX. Huge early feel upgrade."
+                                  "note":  "<bold>{#5 (Act 1) — HONED INSTINCTS:} +10% Proj Speed, +6% Attack Speed, +10 DEX. Huge early feel upgrade."
                               },
                               {
                                   "id":  "projectiles16",
@@ -48,7 +57,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "projectiles23",
-                                  "note":  "<bold>{#7 (Act 1) â€” CLEAN SHOT:} 15% Pierce + 15% Projectile Damage. Makes Poisonburst clear packs cleanly."
+                                  "note":  "<bold>{#7 (Act 1) — CLEAN SHOT:} 15% Pierce + 15% Projectile Damage. Makes Poisonburst clear packs cleanly."
                               },
                               {
                                   "id":  "projectiles17",
@@ -60,11 +69,11 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "dexterity19",
-                                  "note":  "<green>{#10 (Act 1) â€” ATTRIBUTE: Pick DEX (+5)} Gateway into your first Poison wheel."
+                                  "note":  "<green>{#10 (Act 1) — ATTRIBUTE: Pick DEX (+5)} Gateway into your first Poison wheel."
                               },
                               {
                                   "id":  "dexterity36",
-                                  "note":  "<green>{#11 (Act 1) â€” ATTRIBUTE: Pick DEX (+5)} Connects directly to Crippling Toxins."
+                                  "note":  "<green>{#11 (Act 1) — ATTRIBUTE: Pick DEX (+5)} Connects directly to Crippling Toxins."
                               },
                               {
                                   "id":  "poison17",
@@ -80,15 +89,15 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison18",
-                                  "note":  "<bold>{#15 (Act 1) â€” CRIPPLING TOXINS:} +25% Poison Magnitude + 25% Maim on Poisoned enemies (slows bosses!)."
+                                  "note":  "<bold>{#15 (Act 1) — CRIPPLING TOXINS:} +25% Poison Magnitude + 25% Maim on Poisoned enemies (slows bosses!)."
                               },
                               {
                                   "id":  "flasks20_",
-                                  "note":  "<green>{#16 (Act 2)} +15% Life & Mana Flask Recovery â€” prepping for Trial 1 Acidic Concoction."
+                                  "note":  "<green>{#16 (Act 2)} +15% Life & Mana Flask Recovery — prepping for Trial 1 Acidic Concoction."
                               },
                               {
                                   "id":  "flasks21",
-                                  "note":  "<bold>{#17 (Act 2) â€” COMBAT ALCHEMY:} 10% chance flasks cost NO charges + 30% Recovery. Huge for Acidic Concoction!"
+                                  "note":  "<bold>{#17 (Act 2) — COMBAT ALCHEMY:} 10% chance flasks cost NO charges + 30% Recovery. Huge for Acidic Concoction!"
                               },
                               {
                                   "id":  "flasks19_",
@@ -96,7 +105,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "ranger_huntress_notable1",
-                                  "note":  "<bold>{#19 (Act 2) â€” BLUR:} +4% Movement Speed, +20% Evasion, +10 DEX."
+                                  "note":  "<bold>{#19 (Act 2) — BLUR:} +4% Movement Speed, +20% Evasion, +10 DEX."
                               },
                               {
                                   "id":  "flasks22",
@@ -104,23 +113,23 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "flasks24",
-                                  "note":  "<bold>{#21 (Act 2) â€” CAUTIOUS CONCOCTIONS:} +15% Flask Duration & +15% Flask Charges gained."
+                                  "note":  "<bold>{#21 (Act 2) — CAUTIOUS CONCOCTIONS:} +15% Flask Duration & +15% Flask Charges gained."
                               },
                               {
                                   "id":  "flasks23",
-                                  "note":  "<green>{#22 (Act 2)} +15% Flask Charges gained â€” bridges right into Quiver + Poison wheels with zero backtracking."
+                                  "note":  "<green>{#22 (Act 2)} +15% Flask Charges gained — bridges right into Quiver + Poison wheels with zero backtracking."
                               },
                               {
                                   "id":  "dexterity21",
-                                  "note":  "<green>{#23 (Act 2) â€” ATTRIBUTE: Pick INT (+5)} Starts building INT for Despair / Withering Presence / Blue supports."
+                                  "note":  "<green>{#23 (Act 2) — ATTRIBUTE: Pick INT (+5)} Starts building INT for Despair / Withering Presence / Blue supports."
                               },
                               {
                                   "id":  "dexterity20",
-                                  "note":  "<green>{#24 (Act 2) â€” ATTRIBUTE: Pick INT (+5)}"
+                                  "note":  "<green>{#24 (Act 2) — ATTRIBUTE: Pick INT (+5)}"
                               },
                               {
                                   "id":  "attributes29",
-                                  "note":  "<green>{#25 (Act 2) â€” ATTRIBUTE: Pick DEX (+5)} Hub for Set I Master Fletching AND Set II Intense Dose!"
+                                  "note":  "<green>{#25 (Act 2) — ATTRIBUTE: Pick DEX (+5)} Hub for Set I Master Fletching AND Set II Intense Dose!"
                               },
                               {
                                   "id":  "quivers2",
@@ -134,27 +143,27 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "quivers4",
-                                  "note":  "<bold>{#28 [WEAPON SET I ONLY] (Act 2) â€” MASTER FLETCHING:} +20% Quiver bonuses! Allocate as Weapon Set I (pair with #28-W2 Intense Dose on Set II!).",
+                                  "note":  "<bold>{#28 [WEAPON SET I ONLY] (Act 2) — MASTER FLETCHING:} +20% Quiver bonuses! Allocate as Weapon Set I (pair with #28-W2 Intense Dose on Set II!).",
                                   "weapon_set":  1
                               },
                               {
                                   "id":  "ailments42",
-                                  "note":  "<bold>{#26-W2 [WEAPON SET II ONLY] (Act 2 â€” Acidic Concoction):} +10% Ailment Chance (off #25). Free Set II point paired with #26 Set I!",
+                                  "note":  "<bold>{#26-W2 [WEAPON SET II ONLY] (Act 2 — Acidic Concoction):} +10% Ailment Chance (off #25). Free Set II point paired with #26 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "ailments41_",
-                                  "note":  "<bold>{#27-W2 [WEAPON SET II ONLY] (Act 2 â€” Acidic Concoction):} +10% Ailment Chance. Free Set II point paired with #27 Set I!",
+                                  "note":  "<bold>{#27-W2 [WEAPON SET II ONLY] (Act 2 — Acidic Concoction):} +10% Ailment Chance. Free Set II point paired with #27 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "ailments43",
-                                  "note":  "<bold>{#28-W2 [WEAPON SET II ONLY] (Act 2) â€” INTENSE DOSE:} +15% Poison Duration + 20% Ailment Chance on every Acidic Concoction throw! Paired with #28 Set I.",
+                                  "note":  "<bold>{#28-W2 [WEAPON SET II ONLY] (Act 2) — INTENSE DOSE:} +15% Poison Duration + 20% Ailment Chance on every Acidic Concoction throw! Paired with #28 Set I.",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "dexterity34",
-                                  "note":  "<green>{#29 (Act 2) â€” ATTRIBUTE: Pick INT (+5)} Opens Lasting Toxins, Stacking Toxins & Evasion cluster."
+                                  "note":  "<green>{#29 (Act 2) — ATTRIBUTE: Pick INT (+5)} Opens Lasting Toxins, Stacking Toxins & Evasion cluster."
                               },
                               {
                                   "id":  "poison3",
@@ -166,7 +175,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison28",
-                                  "note":  "<bold>{#32 (Act 2) â€” LASTING TOXINS:} +40% Poison Duration & +10% Skill Duration. Crucial before Trial 2 Overwhelming Toxicity!"
+                                  "note":  "<bold>{#32 (Act 2) — LASTING TOXINS:} +40% Poison Duration & +10% Skill Duration. Crucial before Trial 2 Overwhelming Toxicity!"
                               },
                               {
                                   "id":  "poison37",
@@ -174,11 +183,11 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison30",
-                                  "note":  "<bold>{#34 (Act 2) â€” STACKING TOXINS:} +1 Max Poison. Trial 2 Overwhelming Toxicity DOUBLES this into +2 stacks per Acidic Concoction!"
+                                  "note":  "<bold>{#34 (Act 2) — STACKING TOXINS:} +1 Max Poison. Trial 2 Overwhelming Toxicity DOUBLES this into +2 stacks per Acidic Concoction!"
                               },
                               {
                                   "id":  "jewel_slot1958",
-                                  "note":  "<bold>{#35 (Act 3) â€” JEWEL SOCKET #1:} Slot Emerald with Poison Magnitude, Bow/Proj Damage, Attack Speed, or Evasion. (Must stay Shared!)"
+                                  "note":  "<bold>{#35 (Act 3) — JEWEL SOCKET #1:} Slot Emerald with Poison Magnitude, Bow/Proj Damage, Attack Speed, or Evasion. (Must stay Shared!)"
                               },
                               {
                                   "id":  "evasion17_",
@@ -186,7 +195,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "evasion31",
-                                  "note":  "<bold>{#37 (Act 3) â€” ESCAPE VELOCITY:} +3% Movement Speed + 30% Evasion Rating."
+                                  "note":  "<bold>{#37 (Act 3) — ESCAPE VELOCITY:} +3% Movement Speed + 30% Evasion Rating."
                               },
                               {
                                   "id":  "evasion19",
@@ -194,7 +203,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "evasion30",
-                                  "note":  "<bold>{#39 (Act 3) â€” FREEDOM OF MOVEMENT:} +20% Evasion + 5% less Movement Speed penalty while shooting."
+                                  "note":  "<bold>{#39 (Act 3) — FREEDOM OF MOVEMENT:} +20% Evasion + 5% less Movement Speed penalty while shooting."
                               },
                               {
                                   "id":  "poison20",
@@ -206,11 +215,11 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "dexterity57",
-                                  "note":  "<green>{#42 (Act 3) â€” ATTRIBUTE: Pick STR (+5)} Covers Red supports (Heft, Prolonged Duration, Vitality) + extra Life."
+                                  "note":  "<green>{#42 (Act 3) — ATTRIBUTE: Pick STR (+5)} Covers Red supports (Heft, Prolonged Duration, Vitality) + extra Life."
                               },
                               {
                                   "id":  "attributes74",
-                                  "note":  "<green>{#43 (Act 3) â€” ATTRIBUTE: Pick STR (+5)}"
+                                  "note":  "<green>{#43 (Act 3) — ATTRIBUTE: Pick STR (+5)}"
                               },
                               {
                                   "id":  "flasks37",
@@ -226,7 +235,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "flasks7",
-                                  "note":  "<bold>{#47 (Act 3) â€” SPRING FOREST:} Mana Flasks gain 0.25 charges/sec passively! Solves boss Acidic Concoction sustain forever."
+                                  "note":  "<bold>{#47 (Act 3) — SPRING FOREST:} Mana Flasks gain 0.25 charges/sec passively! Solves boss Acidic Concoction sustain forever."
                               },
                               {
                                   "id":  "flasks29_",
@@ -238,19 +247,19 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "flasks6",
-                                  "note":  "<bold>{#50 (Act 3) â€” AUTUMN FOREST:} Life Flasks gain 0.25 charges/sec, +20% Physical Damage, +20% Plant Duration. Taking BOTH #47 & #50 unlocks Viridi's Boon in the center!"
+                                  "note":  "<bold>{#50 (Act 3) — AUTUMN FOREST:} Life Flasks gain 0.25 charges/sec, +20% Physical Damage, +20% Plant Duration. Taking BOTH #47 & #50 unlocks Viridi's Boon in the center!"
                               },
                               {
                                   "id":  "flasks26",
-                                  "note":  "<bold>{#51 (Act 3) â€” VIRIDI'S BOON (UNLOCKED CENTER NODE!):} Appears once BOTH Spring Forest (#47) AND Autumn Forest (#50) are allocated! Gain ONSLAUGHT on Flask use + Poison removal!"
+                                  "note":  "<bold>{#51 (Act 3) — VIRIDI'S BOON (UNLOCKED CENTER NODE!):} Appears once BOTH Spring Forest (#47) AND Autumn Forest (#50) are allocated! Gain ONSLAUGHT on Flask use + Poison removal!"
                               },
                               {
                                   "id":  "dexterity58",
-                                  "note":  "<green>{#52 (Act 3) â€” ATTRIBUTE: Pick INT (+5)} Off #43 heading north to Wrapped Quiver."
+                                  "note":  "<green>{#52 (Act 3) — ATTRIBUTE: Pick INT (+5)} Off #43 heading north to Wrapped Quiver."
                               },
                               {
                                   "id":  "dexterity59",
-                                  "note":  "<green>{#53 (Act 3) â€” ATTRIBUTE: Pick INT (+5)} Central hub for Set I Wrapped Quiver, Set I Falcon Technique & Shared Beastial Skin."
+                                  "note":  "<green>{#53 (Act 3) — ATTRIBUTE: Pick INT (+5)} Central hub for Set I Wrapped Quiver, Set I Falcon Technique & Shared Beastial Skin."
                               },
                               {
                                   "id":  "quivers7",
@@ -264,31 +273,31 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "quivers9",
-                                  "note":  "<bold>{#56 [WEAPON SET I ONLY] (Act 3) â€” WRAPPED QUIVER:} +20% Quiver bonuses (+64% total on Bow Set I!). Pair with #56-W2 Wasting on Set II!",
+                                  "note":  "<bold>{#56 [WEAPON SET I ONLY] (Act 3) — WRAPPED QUIVER:} +20% Quiver bonuses (+64% total on Bow Set I!). Pair with #56-W2 Wasting on Set II!",
                                   "weapon_set":  1
                               },
                               {
                                   "id":  "ailments44",
-                                  "note":  "<bold>{#54-W2 [WEAPON SET II ONLY] (Act 3 â€” Acidic Concoction):} +6% Poison Duration & +6% Ailment Chance (off #28-W2 Intense Dose). Paired with #54 Set I!",
+                                  "note":  "<bold>{#54-W2 [WEAPON SET II ONLY] (Act 3 — Acidic Concoction):} +6% Poison Duration & +6% Ailment Chance (off #28-W2 Intense Dose). Paired with #54 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "ailments45",
-                                  "note":  "<bold>{#55-W2 [WEAPON SET II ONLY] (Act 3 â€” Acidic Concoction):} +6% Poison Duration & +6% Ailment Chance. Paired with #55 Set I!",
+                                  "note":  "<bold>{#55-W2 [WEAPON SET II ONLY] (Act 3 — Acidic Concoction):} +6% Poison Duration & +6% Ailment Chance. Paired with #55 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "ailments39_",
-                                  "note":  "<bold>{#56-W2 [WEAPON SET II ONLY] (Act 3) â€” WASTING:} +15% Poison Duration (+42% total from Set II wheel!) + 30% Hit Dmg vs Poisoned! Paired with #56 Set I.",
+                                  "note":  "<bold>{#56-W2 [WEAPON SET II ONLY] (Act 3) — WASTING:} +15% Poison Duration (+42% total from Set II wheel!) + 30% Hit Dmg vs Poisoned! Paired with #56 Set I.",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "dexterity41",
-                                  "note":  "<green>{#57 (Act 4) â€” ATTRIBUTE: Pick INT (+5)}"
+                                  "note":  "<green>{#57 (Act 4) — ATTRIBUTE: Pick INT (+5)}"
                               },
                               {
                                   "id":  "dexterity42",
-                                  "note":  "<green>{#58 (Act 4) â€” ATTRIBUTE: Pick INT (+5)}"
+                                  "note":  "<green>{#58 (Act 4) — ATTRIBUTE: Pick INT (+5)}"
                               },
                               {
                                   "id":  "poison33",
@@ -300,7 +309,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison29",
-                                  "note":  "<bold>{#61 (Act 4) â€” LOW TOLERANCE:} +60% Poison Magnitude on non-poisoned targets. 1-shots white/blue packs with Herald of Plague!"
+                                  "note":  "<bold>{#61 (Act 4) — LOW TOLERANCE:} +60% Poison Magnitude on non-poisoned targets. 1-shots white/blue packs with Herald of Plague!"
                               },
                               {
                                   "id":  "poison32",
@@ -312,23 +321,23 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "evasion39",
-                                  "note":  "<bold>{#64 (Act 4) â€” CATLIKE AGILITY:} +25% Evasion (+40% after Dodge Roll) + 3% less MS penalty. Huge before Trial 3 Sustainable Practices!"
+                                  "note":  "<bold>{#64 (Act 4) — CATLIKE AGILITY:} +25% Evasion (+40% after Dodge Roll) + 3% less MS penalty. Huge before Trial 3 Sustainable Practices!"
                               },
                               {
                                   "id":  "attributes26",
-                                  "note":  "<green>{#65 (Act 4) â€” ATTRIBUTE: Pick STR (+5)} Hub for Escalating/Building Toxins AND Set II Material Solidification!"
+                                  "note":  "<green>{#65 (Act 4) — ATTRIBUTE: Pick STR (+5)} Hub for Escalating/Building Toxins AND Set II Material Solidification!"
                               },
                               {
                                   "id":  "attributes27",
-                                  "note":  "<green>{#66 (Act 4) â€” ATTRIBUTE: Pick INT (+5)}"
+                                  "note":  "<green>{#66 (Act 4) — ATTRIBUTE: Pick INT (+5)}"
                               },
                               {
                                   "id":  "attributes34",
-                                  "note":  "<green>{#67 (Act 4) â€” ATTRIBUTE: Pick STR (+5)}"
+                                  "note":  "<green>{#67 (Act 4) — ATTRIBUTE: Pick STR (+5)}"
                               },
                               {
                                   "id":  "dexterity48",
-                                  "note":  "<green>{#68 (Act 4) â€” ATTRIBUTE: Pick DEX (+5)}"
+                                  "note":  "<green>{#68 (Act 4) — ATTRIBUTE: Pick DEX (+5)}"
                               },
                               {
                                   "id":  "poison7",
@@ -344,7 +353,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison9",
-                                  "note":  "<bold>{#72 (Act 5) â€” ESCALATING TOXINS:} Up to +100% Poison Duration! Completely erases Overwhelming Toxicity's duration penalty!"
+                                  "note":  "<bold>{#72 (Act 5) — ESCALATING TOXINS:} Up to +100% Poison Duration! Completely erases Overwhelming Toxicity's duration penalty!"
                               },
                               {
                                   "id":  "poison8",
@@ -352,7 +361,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison38",
-                                  "note":  "<bold>{#74 (Act 5) â€” TOXIC TOLERANCE:} Full Poison Immunity! Massive endgame QoL."
+                                  "note":  "<bold>{#74 (Act 5) — TOXIC TOLERANCE:} Full Poison Immunity! Massive endgame QoL."
                               },
                               {
                                   "id":  "poison6",
@@ -364,11 +373,11 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison16",
-                                  "note":  "<bold>{#77 (Act 5) â€” BUILDING TOXINS:} +1 Max Poison (DOUBLED by Overwhelming Toxicity to +2 MORE stacks per Acidic Concoction!)."
+                                  "note":  "<bold>{#77 (Act 5) — BUILDING TOXINS:} +1 Max Poison (DOUBLED by Overwhelming Toxicity to +2 MORE stacks per Acidic Concoction!)."
                               },
                               {
                                   "id":  "attack_speed19",
-                                  "note":  "<bold>{#78 [WEAPON SET I ONLY] (Act 6):} +2% Attack Speed & +5 DEX (off #53). Allocate as Set I â€” make sure Herald/Wind Dancer still meet DEX on Set II! Pair with #78-W2.",
+                                  "note":  "<bold>{#78 [WEAPON SET I ONLY] (Act 6):} +2% Attack Speed & +5 DEX (off #53). Allocate as Set I — make sure Herald/Wind Dancer still meet DEX on Set II! Pair with #78-W2.",
                                   "weapon_set":  1
                               },
                               {
@@ -383,36 +392,36 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "attack_speed34",
-                                  "note":  "<bold>{#81 [WEAPON SET I ONLY] (Act 6) â€” FALCON TECHNIQUE:} Up to +12% Attack Speed from DEX (+18% AS total on Bow Set I!). Pair with #81-W2 Material Solidification!",
+                                  "note":  "<bold>{#81 [WEAPON SET I ONLY] (Act 6) — FALCON TECHNIQUE:} Up to +12% Attack Speed from DEX (+18% AS total on Bow Set I!). Pair with #81-W2 Material Solidification!",
                                   "weapon_set":  1
                               },
                               {
                                   "id":  "physical47",
-                                  "note":  "<bold>{#78-W2 [WEAPON SET II ONLY] (Act 6 â€” Acidic Concoction):} +6% Physical Damage & +10% Armour Break (off #65). Paired with #78 Set I!",
+                                  "note":  "<bold>{#78-W2 [WEAPON SET II ONLY] (Act 6 — Acidic Concoction):} +6% Physical Damage & +10% Armour Break (off #65). Paired with #78 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "physical43",
-                                  "note":  "<bold>{#79-W2 [WEAPON SET II ONLY] (Act 6 â€” Acidic Concoction):} +20% Armour Break (travel to Material Solidification). Paired with #79 Set I!",
+                                  "note":  "<bold>{#79-W2 [WEAPON SET II ONLY] (Act 6 — Acidic Concoction):} +20% Armour Break (travel to Material Solidification). Paired with #79 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "physical49",
-                                  "note":  "<bold>{#80-W2 [WEAPON SET II ONLY] (Act 6 â€” Acidic Concoction):} +6% Physical Damage & +10% Armour Break. Paired with #80 Set I!",
+                                  "note":  "<bold>{#80-W2 [WEAPON SET II ONLY] (Act 6 — Acidic Concoction):} +6% Physical Damage & +10% Armour Break. Paired with #80 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "physical40",
-                                  "note":  "<bold>{#81-W2 [WEAPON SET II ONLY] (Act 6) â€” MATERIAL SOLIDIFICATION:} GAIN 8% OF DAMAGE AS EXTRA PHYSICAL DAMAGE! Pure multiplicative boost to Acidic Concoction Gas Cloud & Necrotic Poison! Paired with #81 Set I.",
+                                  "note":  "<bold>{#81-W2 [WEAPON SET II ONLY] (Act 6) — MATERIAL SOLIDIFICATION:} GAIN 8% OF DAMAGE AS EXTRA PHYSICAL DAMAGE! Pure multiplicative boost to Acidic Concoction Gas Cloud & Necrotic Poison! Paired with #81 Set I.",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "dexterity106",
-                                  "note":  "<green>{#82 (Maps)} +8 DEX (Shared â€” off #53 leading to Beastial Skin + Enhanced Reflexes)."
+                                  "note":  "<green>{#82 (Maps)} +8 DEX (Shared — off #53 leading to Beastial Skin + Enhanced Reflexes)."
                               },
                               {
                                   "id":  "dexterity102",
-                                  "note":  "<bold>{#83 (Maps) â€” PROFICIENCY:} +25 DEX (keeps both Weapon Sets well above Green gem DEX reqs + feeds Falcon Technique!)."
+                                  "note":  "<bold>{#83 (Maps) — PROFICIENCY:} +25 DEX (keeps both Weapon Sets well above Green gem DEX reqs + feeds Falcon Technique!)."
                               },
                               {
                                   "id":  "dexterity110",
@@ -424,7 +433,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "evasion33",
-                                  "note":  "<bold>{#86 (Maps) â€” BEASTIAL SKIN:} +100% Evasion from Body Armour! Double-dips into Sustainable Practices Elemental DR!"
+                                  "note":  "<bold>{#86 (Maps) — BEASTIAL SKIN:} +100% Evasion from Body Armour! Double-dips into Sustainable Practices Elemental DR!"
                               },
                               {
                                   "id":  "evasion16",
@@ -432,7 +441,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "evasion32",
-                                  "note":  "<bold>{#88 (Maps) â€” ENHANCED REFLEXES:} +20% Evasion, Deflection = 5% Evasion, +8% increased DEX."
+                                  "note":  "<bold>{#88 (Maps) — ENHANCED REFLEXES:} +20% Evasion, Deflection = 5% Evasion, +8% increased DEX."
                               },
                               {
                                   "id":  "attack18",
@@ -448,19 +457,19 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "melee31",
-                                  "note":  "<bold>{#92 (Maps) â€” INFUSED EDGE:} +15% Poison Duration + Recover 2% Mana on Necrotic Poison kill! Solves mapping mana forever."
+                                  "note":  "<bold>{#92 (Maps) — INFUSED EDGE:} +15% Poison Duration + Recover 2% Mana on Necrotic Poison kill! Solves mapping mana forever."
                               },
                               {
                                   "id":  "attributes22_",
-                                  "note":  "<green>{#93 (Maps) â€” ATTRIBUTE: Pick DEX (+5)} Heading north off #57 to Leeching Toxins."
+                                  "note":  "<green>{#93 (Maps) — ATTRIBUTE: Pick DEX (+5)} Heading north off #57 to Leeching Toxins."
                               },
                               {
                                   "id":  "attributes35",
-                                  "note":  "<green>{#94 (Maps) â€” ATTRIBUTE: Pick INT (+5)}"
+                                  "note":  "<green>{#94 (Maps) — ATTRIBUTE: Pick INT (+5)}"
                               },
                               {
                                   "id":  "attributes75",
-                                  "note":  "<green>{#95 (Maps) â€” ATTRIBUTE: Pick STR (+5)}"
+                                  "note":  "<green>{#95 (Maps) — ATTRIBUTE: Pick STR (+5)}"
                               },
                               {
                                   "id":  "poison24_",
@@ -476,7 +485,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "poison27",
-                                  "note":  "<bold>{#99 (Maps, ~Lv 76) â€” LEECHING TOXINS:} +30% Poison Magnitude + Recover 3% Max Life on killing Poisoned enemies!"
+                                  "note":  "<bold>{#99 (Maps, ~Lv 76) — LEECHING TOXINS:} +30% Poison Magnitude + Recover 3% Max Life on killing Poisoned enemies!"
                               },
                               {
                                   "id":  "azmerianimals47",
@@ -492,23 +501,23 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "azmerianimals48",
-                                  "note":  "<bold>{#103 (Lv 80) â€” THE NOBLE WOLF:} +5% Spirit Reservation Efficiency + 10 DEX."
+                                  "note":  "<bold>{#103 (Lv 80) — THE NOBLE WOLF:} +5% Spirit Reservation Efficiency + 10 DEX."
                               },
                               {
                                   "id":  "jewel_slot1966",
-                                  "note":  "<bold>{#104 (Lv 81) â€” JEWEL SOCKET #2:} Slot Emerald with Poison Magnitude, Max Poison, Attack Speed, or Evasion. (Must stay Shared!)"
+                                  "note":  "<bold>{#104 (Lv 81) — JEWEL SOCKET #2:} Slot Emerald with Poison Magnitude, Max Poison, Attack Speed, or Evasion. (Must stay Shared!)"
                               },
                               {
                                   "id":  "dexterity50",
-                                  "note":  "<green>{#105 (Lv 82) â€” ATTRIBUTE: Pick DEX (+5)} Off #67; hub for Agonising Calamity AND Set I Quick Fingers!"
+                                  "note":  "<green>{#105 (Lv 82) — ATTRIBUTE: Pick DEX (+5)} Off #67; hub for Agonising Calamity AND Set I Quick Fingers!"
                               },
                               {
                                   "id":  "attributes10",
-                                  "note":  "<green>{#106 (Lv 83) â€” ATTRIBUTE: Pick DEX (+5)}"
+                                  "note":  "<green>{#106 (Lv 83) — ATTRIBUTE: Pick DEX (+5)}"
                               },
                               {
                                   "id":  "dexterity51",
-                                  "note":  "<green>{#107 (Lv 84) â€” ATTRIBUTE: Pick INT (+5)} Hub for Agonising Calamity & Bond of the Mamba/Viper."
+                                  "note":  "<green>{#107 (Lv 84) — ATTRIBUTE: Pick INT (+5)} Hub for Agonising Calamity & Bond of the Mamba/Viper."
                               },
                               {
                                   "id":  "heralds12_",
@@ -520,7 +529,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "heralds20",
-                                  "note":  "<bold>{#110 (Lv 87) â€” AGONISING CALAMITY:} +40% Chaos Damage while affected by Herald of Plague (+64% total Chaos/Poison Dmg on BOTH Weapon Sets!)."
+                                  "note":  "<bold>{#110 (Lv 87) — AGONISING CALAMITY:} +40% Chaos Damage while affected by Herald of Plague (+64% total Chaos/Poison Dmg on BOTH Weapon Sets!)."
                               },
                               {
                                   "id":  "bow19",
@@ -539,32 +548,32 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "bow23",
-                                  "note":  "<bold>{#114 [WEAPON SET I ONLY] (Lv 91) â€” QUICK FINGERS:} +24% Surpassing chance (+50% total!) for +1 Bow Projectile! Pair with #114-W2 Forager!",
+                                  "note":  "<bold>{#114 [WEAPON SET I ONLY] (Lv 91) — QUICK FINGERS:} +24% Surpassing chance (+50% total!) for +1 Bow Projectile! Pair with #114-W2 Forager!",
                                   "weapon_set":  1
                               },
                               {
                                   "id":  "life_flasks49",
-                                  "note":  "<bold>{#111-W2 [WEAPON SET II ONLY] (Lv 88 â€” Acidic Concoction):} +10% Flask Charges gained (off #66). Paired with #111 Set I!",
+                                  "note":  "<bold>{#111-W2 [WEAPON SET II ONLY] (Lv 88 — Acidic Concoction):} +10% Flask Charges gained (off #66). Paired with #111 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "life_flasks53",
-                                  "note":  "<bold>{#112-W2 [WEAPON SET II ONLY] (Lv 89 â€” Acidic Concoction):} +10% Flask Charges gained. Paired with #112 Set I!",
+                                  "note":  "<bold>{#112-W2 [WEAPON SET II ONLY] (Lv 89 — Acidic Concoction):} +10% Flask Charges gained. Paired with #112 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "life_flasks31",
-                                  "note":  "<bold>{#113-W2 [WEAPON SET II ONLY] (Lv 90 â€” Acidic Concoction):} +10% Flask Charges gained. Paired with #113 Set I!",
+                                  "note":  "<bold>{#113-W2 [WEAPON SET II ONLY] (Lv 90 — Acidic Concoction):} +10% Flask Charges gained. Paired with #113 Set I!",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "life_flasks58_",
-                                  "note":  "<bold>{#114-W2 [WEAPON SET II ONLY] (Lv 91) â€” FORAGER:} +0.25 Mana & Life Flask charges/sec (+30% charges gained) + 50% Accuracy on Life Flask! Infinite boss Acidic Concoction ammo! Paired with #114 Set I.",
+                                  "note":  "<bold>{#114-W2 [WEAPON SET II ONLY] (Lv 91) — FORAGER:} +0.25 Mana & Life Flask charges/sec (+30% charges gained) + 50% Accuracy on Life Flask! Infinite boss Acidic Concoction ammo! Paired with #114 Set I.",
                                   "weapon_set":  2
                               },
                               {
                                   "id":  "dexterity52",
-                                  "note":  "<green>{#115 (Lv 92) â€” ATTRIBUTE: Pick DEX (+5)} Off #107 heading to Bond of the Mamba & Bond of the Viper."
+                                  "note":  "<green>{#115 (Lv 92) — ATTRIBUTE: Pick DEX (+5)} Off #107 heading to Bond of the Mamba & Bond of the Viper."
                               },
                               {
                                   "id":  "companions67",
@@ -580,7 +589,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "companions52",
-                                  "note":  "<bold>{#119 (Lv 96) â€” BOND OF THE MAMBA:} Gain 4% of Physical Damage as Extra Chaos Damage! Scales BOTH Weapon Sets."
+                                  "note":  "<bold>{#119 (Lv 96) — BOND OF THE MAMBA:} Gain 4% of Physical Damage as Extra Chaos Damage! Scales BOTH Weapon Sets."
                               },
                               {
                                   "id":  "companions68",
@@ -588,7 +597,7 @@ window.POE2_PRESETS_1_0 = [
                               },
                               {
                                   "id":  "companions53",
-                                  "note":  "<bold>{#121 (Lv 98) â€” BOND OF THE VIPER:} +16% Skill Effect Duration (longer Gas Clouds!) & +16% Poison Magnitude!"
+                                  "note":  "<bold>{#121 (Lv 98) — BOND OF THE VIPER:} +16% Skill Effect Duration (longer Gas Clouds!) & +16% Poison Magnitude!"
                               },
                               {
                                   "id":  "poison15",
@@ -620,23 +629,23 @@ window.POE2_PRESETS_1_0 = [
         "skills":  [
                        {
                            "id":  "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
-                           "note":  "<bold>{LEVEL PRIORITY #1 â€” Main 1-Button Map Clear & Stack Builder (Weapon Set I ONLY).}\nKeep this your highest-level gem! Upgraded for live 1.0 supports.\nSupport Priority: #1 Deadly Poison II -> #2 Swift Affliction II -> #3 Bursting Plague -> #4 Fork (zero damage penalty!) -> #5 Escalating Poison.\nNote: Use Multishot I/II until Fork (Lv 33). If wielding Slivertongue bow (built-in Fork!), swap Fork for Heft or Chaos Attunement!\nEndgame Lineage Chase: Hyrri's Draw, Uul-Netol's Embrace, or Dialla's Desire.",
+                           "note":  "<bold>{LEVEL PRIORITY #1 — Main 1-Button Map Clear & Stack Builder (Weapon Set I ONLY).}\nKeep this your highest-level gem! Upgraded for live 1.0 supports.\nSupport Priority: #1 Deadly Poison II -> #2 Swift Affliction II -> #3 Bursting Plague -> #4 Fork (zero damage penalty!) -> #5 Escalating Poison.\nNote: Use Multishot I/II until Fork (Lv 33). If wielding Slivertongue bow (built-in Fork!), swap Fork for Heft or Chaos Attunement!\nEndgame Lineage Chase: Hyrri's Draw, Uul-Netol's Embrace, or Dialla's Desire.",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
-                                                "note":  "<green>{PRIORITY #1:} Deadly Poison II (Tier 4, ilvl 45 â€” use Deadly Poison I Tier 2 early). 100% MORE Poison Magnitude!"
+                                                "note":  "<green>{PRIORITY #1:} Deadly Poison II (Tier 4, ilvl 45 — use Deadly Poison I Tier 2 early). 100% MORE Poison Magnitude!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
-                                                "note":  "<green>{PRIORITY #2:} Swift Affliction II (Tier 3, ilvl 33 â€” use Swift Affliction I Tier 1 early). 30% MORE Poison Magnitude for only 10% less duration!"
+                                                "note":  "<green>{PRIORITY #2:} Swift Affliction II (Tier 3, ilvl 33 — use Swift Affliction I Tier 1 early). 30% MORE Poison Magnitude for only 10% less duration!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemBurstingPlague",
-                                                "note":  "<green>{PRIORITY #3:} Bursting Plague (Tier 2). Enemies explode in Plague Burst on death â€” effortless 1-button map clear! (Pure boss alt: Chaos Attunement or Chaos Mastery.)"
+                                                "note":  "<green>{PRIORITY #3:} Bursting Plague (Tier 2). Enemies explode in Plague Burst on death — effortless 1-button map clear! (Pure boss alt: Chaos Attunement or Chaos Mastery.)"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemFork",
-                                                "note":  "<green>{PRIORITY #4 (4-Link):} Fork (Tier 3, ilvl 33 â€” use Multishot I/II earlier). Insane screen clear with ZERO damage/speed penalty! (If using Slivertongue bow, swap Fork to Heft or Chaos Attunement!)"
+                                                "note":  "<green>{PRIORITY #4 (4-Link):} Fork (Tier 3, ilvl 33 — use Multishot I/II earlier). Insane screen clear with ZERO damage/speed penalty! (If using Slivertongue bow, swap Fork to Heft or Chaos Attunement!)"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemComorbidity",
@@ -646,41 +655,41 @@ window.POE2_PRESETS_1_0 = [
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemGasArrow",
-                           "note":  "<bold>{LEVEL PRIORITY #2 â€” Persistent Necrotic Poison Cloud (Weapon Set I ONLY).}\nApplies Necrotic Poison bypassing max stack cap! Do NOT get Added Fire Damage on Bow/Quiver/Rings.\nSupport Priority: #1 Deadly Poison II -> #2 Swift Affliction II -> #3 Cloud Of Vipers (NEW 1.0!) -> #4 Magnified Area II -> #5 Prolonged Duration II.",
+                           "note":  "<bold>{LEVEL PRIORITY #2 — Persistent Necrotic Poison Cloud (Weapon Set I ONLY).}\nApplies Necrotic Poison bypassing max stack cap! Do NOT get Added Fire Damage on Bow/Quiver/Rings.\nSupport Priority: #1 Deadly Poison II -> #2 Swift Affliction II -> #3 Cloud Of Vipers (NEW 1.0!) -> #4 Magnified Area II -> #5 Prolonged Duration II.",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
-                                                "note":  "<green>{PRIORITY #1:} Deadly Poison II (Tier 4 â€” use Deadly Poison I early). 100% MORE Necrotic Poison Magnitude!"
+                                                "note":  "<green>{PRIORITY #1:} Deadly Poison II (Tier 4 — use Deadly Poison I early). 100% MORE Necrotic Poison Magnitude!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
-                                                "note":  "<green>{PRIORITY #2:} Swift Affliction II (Tier 3 â€” use Swift Affliction I early). 30% MORE Poison Magnitude!"
+                                                "note":  "<green>{PRIORITY #2:} Swift Affliction II (Tier 3 — use Swift Affliction I early). 30% MORE Poison Magnitude!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemCloudOfVipers",
-                                                "note":  "<green>{PRIORITY #3 (NEW 1.0 GEM!):} Cloud Of Vipers (Tier 3, ilvl 33). Spawns vipers inside your Gas Cloud that bite every 0.33s & SLOW bosses by 30% â€” replaces Vine Arrow's slow with 0 extra buttons!"
+                                                "note":  "<green>{PRIORITY #3 (NEW 1.0 GEM!):} Cloud Of Vipers (Tier 3, ilvl 33). Spawns vipers inside your Gas Cloud that bite every 0.33s & SLOW bosses by 30% — replaces Vine Arrow's slow with 0 extra buttons!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-                                                "note":  "<green>{PRIORITY #4 (4-Link):} Magnified Area II (Tier 3 â€” use Magnified Area I early). Huge gas cloud radius."
+                                                "note":  "<green>{PRIORITY #4 (4-Link):} Magnified Area II (Tier 3 — use Magnified Area I early). Huge gas cloud radius."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemPersistenceTwo",
-                                                "note":  "<green>{PRIORITY #5 (5-Link):} Prolonged Duration II (Tier 3 â€” use Prolonged Duration I early). Longer clouds! (Pure DPS alt: Heft Tier 5, Chaos Attunement Tier 3, or Uul-Netol's Embrace Lineage.)"
+                                                "note":  "<green>{PRIORITY #5 (5-Link):} Prolonged Duration II (Tier 3 — use Prolonged Duration I early). Longer clouds! (Pure DPS alt: Heft Tier 5, Chaos Attunement Tier 3, or Uul-Netol's Embrace Lineage.)"
                                             }
                                         ]
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemAscendancyPoisonousConcoction",
-                           "note":  "<bold>{LEVEL PRIORITY #2 (Auto-Levels!) â€” Boss Nuke Payoff (Weapon Set II ONLY: UNARMED).}\nLeave Weapon Set II EMPTY and bind ONLY Set II! Auto-swaps into Set II passives (+42% Poison Dur + Gain 8% Extra Phys + Double Mana Flask Regen).\nSupport Priority: #1 Deadly Poison II -> #2 Swift Affliction II -> #3 Concentrated Area -> #4 Prolonged Duration II -> #5 Heft.\nEndgame Lineage BIS: Rigwald's Ferocity (massive MORE Dmg on Set II!) or Arakaali's Lust (up to +40% MORE Dmg per poison!).",
+                           "note":  "<bold>{LEVEL PRIORITY #2 (Auto-Levels!) — Boss Nuke Payoff (Weapon Set II ONLY: UNARMED).}\nLeave Weapon Set II EMPTY and bind ONLY Set II! Auto-swaps into Set II passives (+42% Poison Dur + Gain 8% Extra Phys + Double Mana Flask Regen).\nSupport Priority: #1 Deadly Poison II -> #2 Swift Affliction II -> #3 Concentrated Area -> #4 Prolonged Duration II -> #5 Heft.\nEndgame Lineage BIS: Rigwald's Ferocity (massive MORE Dmg on Set II!) or Arakaali's Lust (up to +40% MORE Dmg per poison!).",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
-                                                "note":  "<green>{PRIORITY #1:} Deadly Poison II (Tier 4 â€” use Deadly Poison I early). 100% MORE Necrotic Poison Magnitude on the concoction & scaling Gas Cloud!"
+                                                "note":  "<green>{PRIORITY #1:} Deadly Poison II (Tier 4 — use Deadly Poison I early). 100% MORE Necrotic Poison Magnitude on the concoction & scaling Gas Cloud!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
-                                                "note":  "<green>{PRIORITY #2:} Swift Affliction II (Tier 3 â€” use Swift Affliction I early). 30% MORE Poison Magnitude!"
+                                                "note":  "<green>{PRIORITY #2:} Swift Affliction II (Tier 3 — use Swift Affliction I early). 30% MORE Poison Magnitude!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemConcentratedEffect",
@@ -688,29 +697,29 @@ window.POE2_PRESETS_1_0 = [
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemPersistenceTwo",
-                                                "note":  "<green>{PRIORITY #4 (4-Link):} Prolonged Duration II (Tier 3 â€” use Prolonged Duration I early). Keeps converted Necrotic Gas Cloud melting bosses."
+                                                "note":  "<green>{PRIORITY #4 (4-Link):} Prolonged Duration II (Tier 3 — use Prolonged Duration I early). Keeps converted Necrotic Gas Cloud melting bosses."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gem/SupportGemHeft",
-                                                "note":  "<green>{PRIORITY #5 (5-Link):} Heft (Tier 5, ilvl 55 â€” use Magnified Area II or Chaos Attunement earlier). +30% more max Phys! (Endgame Lineage BIS: Rigwald's Ferocity or Arakaali's Lust!)"
+                                                "note":  "<green>{PRIORITY #5 (5-Link):} Heft (Tier 5, ilvl 55 — use Magnified Area II or Chaos Attunement earlier). +30% more max Phys! (Endgame Lineage BIS: Rigwald's Ferocity or Arakaali's Lust!)"
                                             }
                                         ]
                        },
                        {
                            "id":  "Metadata/Items/Gems/SkillGemDespair",
-                           "note":  "<bold>{LEVEL PRIORITY #3 â€” MANDATORY 1-Press Boss Curse (-Chaos Resistance) (Both Sets).}\nBIGGEST missing damage multiplier if you aren't running it yet! Cast ONCE per boss phase (better than any Mark skill for Poison!). Keep level within your INT.",
+                           "note":  "<bold>{LEVEL PRIORITY #3 — MANDATORY 1-Press Boss Curse (-Chaos Resistance) (Both Sets).}\nBIGGEST missing damage multiplier if you aren't running it yet! Cast ONCE per boss phase (better than any Mark skill for Poison!). Keep level within your INT.",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gem/SupportGemCursedGround",
-                                                "note":  "<green>{PRIORITY #1:} Cursed Ground (Tier 3 â€” use Focused Curse Tier 2 earlier). Instant curse zone with zero delay."
+                                                "note":  "<green>{PRIORITY #1:} Cursed Ground (Tier 3 — use Focused Curse Tier 2 earlier). Instant curse zone with zero delay."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemHeightenedCurse",
-                                                "note":  "<green>{PRIORITY #2:} Heightened Curse (Tier 5, ilvl 55 â€” use Magnified Area II earlier). Stronger -Chaos Resistance."
+                                                "note":  "<green>{PRIORITY #2:} Heightened Curse (Tier 5, ilvl 55 — use Magnified Area II earlier). Stronger -Chaos Resistance."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemPersistenceTwo",
-                                                "note":  "<green>{PRIORITY #3:} Prolonged Duration II (Tier 3 â€” use Prolonged Duration I early). Cast once and forget."
+                                                "note":  "<green>{PRIORITY #3:} Prolonged Duration II (Tier 3 — use Prolonged Duration I early). Cast once and forget."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
@@ -720,7 +729,7 @@ window.POE2_PRESETS_1_0 = [
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemVineArrow",
-                           "note":  "<bold>{OPTIONAL UTILITY (Act 1-3) â€” Boss Slow & Early Wither Applicator (Weapon Set I ONLY).}\nGreat early! Once you socket Cloud Of Vipers on Gas Arrow (30% auto-slow) AND enable Withering Presence (auto-Wither), you can DROP Vine Arrow completely or swap it for Toxic Growth!",
+                           "note":  "<bold>{OPTIONAL UTILITY (Act 1-3) — Boss Slow & Early Wither Applicator (Weapon Set I ONLY).}\nGreat early! Once you socket Cloud Of Vipers on Gas Arrow (30% auto-slow) AND enable Withering Presence (auto-Wither), you can DROP Vine Arrow completely or swap it for Toxic Growth!",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemWitheringTouch",
@@ -742,7 +751,7 @@ window.POE2_PRESETS_1_0 = [
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemToxicGrowth",
-                           "note":  "<bold>{BOSS OPENER NUKE (12-Pustule Pre-Stack â€” Weapon Set I ONLY).}\n1.0 buffed max pustules from 5 -> 12 (and 20% Quality = 20% MORE Poison Magnitude!).\nZERO MID-FIGHT PIANO: During boss spawn animation, cast 3x Toxic Growth (12 pustules) -> fire Gas Arrow (pops all 12 instantly to hit full 8-stack poison cap!) -> toss 1x Acidic Concoction (converts ALL 8 into infinite Necrotic Poison + +240% MORE Damage Gas Cloud!). Also auto-Overgrows via Spring Forest (#47)!\nEndgame Lineage BIS: Arakaali's Lust (up to +40% MORE Hit Damage at 8 poison stacks!).",
+                           "note":  "<bold>{BOSS OPENER NUKE (12-Pustule Pre-Stack — Weapon Set I ONLY).}\n1.0 buffed max pustules from 5 -> 12 (and 20% Quality = 20% MORE Poison Magnitude!).\nZERO MID-FIGHT PIANO: During boss spawn animation, cast 3x Toxic Growth (12 pustules) -> fire Gas Arrow (pops all 12 instantly to hit full 8-stack poison cap!) -> toss 1x Acidic Concoction (converts ALL 8 into infinite Necrotic Poison + +240% MORE Damage Gas Cloud!). Also auto-Overgrows via Spring Forest (#47)!\nEndgame Lineage BIS: Arakaali's Lust (up to +40% MORE Hit Damage at 8 poison stacks!).",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
@@ -754,11 +763,11 @@ window.POE2_PRESETS_1_0 = [
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemComorbidity",
-                                                "note":  "<green>{PRIORITY #3:} Escalating Poison (Tier 1) â€” ensures Toxic Growth pre-stack hits the full 8-poison cap immediately!"
+                                                "note":  "<green>{PRIORITY #3:} Escalating Poison (Tier 1) — ensures Toxic Growth pre-stack hits the full 8-poison cap immediately!"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemConcentratedEffect",
-                                                "note":  "<green>{PRIORITY #4:} Concentrated Area (Tier 1) â€” massive burst on pustule explosions. (Endgame Lineage BIS: Arakaali's Lust!)"
+                                                "note":  "<green>{PRIORITY #4:} Concentrated Area (Tier 1) — massive burst on pustule explosions. (Endgame Lineage BIS: Arakaali's Lust!)"
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gem/SupportGemPoisonSpores",
@@ -768,11 +777,11 @@ window.POE2_PRESETS_1_0 = [
                        },
                        {
                            "id":  "Metadata/Items/Gems/SkillGemPlagueBearer",
-                           "note":  "<bold>{OPTIONAL SPIRIT NUKE (30 Spirit â€” Works UNARMED on BOTH Weapon Sets!).}\n1.0 buffed damage +30% AND now inflicts Necrotic Poison (does NOT steal your 8 regular stacks!). Stores poison damage as you clear; press once to pop dense Breach/Ritual packs or add a bonus Necrotic Poison stack on bosses!",
+                           "note":  "<bold>{OPTIONAL SPIRIT NUKE (30 Spirit — Works UNARMED on BOTH Weapon Sets!).}\n1.0 buffed damage +30% AND now inflicts Necrotic Poison (does NOT steal your 8 regular stacks!). Stores poison damage as you clear; press once to pop dense Breach/Ritual packs or add a bonus Necrotic Poison stack on bosses!",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-                                                "note":  "<green>{PRIORITY #1:} Magnified Area II (Tier 3) â€” massive nova radius."
+                                                "note":  "<green>{PRIORITY #1:} Magnified Area II (Tier 3) — massive nova radius."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
@@ -786,11 +795,11 @@ window.POE2_PRESETS_1_0 = [
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemHeraldOfPlague",
-                           "note":  "<bold>{SPIRIT #1 (30 Spirit â€” MANDATORY, Enable on WEAPON SET I ONLY!).}\nRequires Martial Weapon â€” set to Set I ONLY so it snaps right back on after throwing Acidic Concoction (frees 30 Spirit on Set II!).",
+                           "note":  "<bold>{SPIRIT #1 (30 Spirit — MANDATORY, Enable on WEAPON SET I ONLY!).}\nRequires Martial Weapon — set to Set I ONLY so it snaps right back on after throwing Acidic Concoction (frees 30 Spirit on Set II!).",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-                                                "note":  "<green>{PRIORITY #1:} Magnified Area II (Tier 3 â€” use I early). Huge screen-wide poison spread radius."
+                                                "note":  "<green>{PRIORITY #1:} Magnified Area II (Tier 3 — use I early). Huge screen-wide poison spread radius."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemDeadlyHeralds",
@@ -798,45 +807,45 @@ window.POE2_PRESETS_1_0 = [
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemClarityTwo",
-                                                "note":  "<green>{PRIORITY #3:} Clarity II (Tier 4 â€” use Clarity I early). Free Mana Regeneration."
+                                                "note":  "<green>{PRIORITY #3:} Clarity II (Tier 4 — use Clarity I early). Free Mana Regeneration."
                                             }
                                         ]
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemWindDancer",
-                           "note":  "<bold>{SPIRIT #2 (30 Spirit â€” Enable on WEAPON SET I ONLY!).}\nRequires Martial Weapon â€” MUST be Set I ONLY so it re-enables cleanly after Acidic Concoction! Massive MORE Evasion + Sustainable Practices Ele DR. (Alt if boss dropout bugs you: Ghost Dance on BOTH sets.)",
+                           "note":  "<bold>{SPIRIT #2 (30 Spirit — Enable on WEAPON SET I ONLY!).}\nRequires Martial Weapon — MUST be Set I ONLY so it re-enables cleanly after Acidic Concoction! Massive MORE Evasion + Sustainable Practices Ele DR. (Alt if boss dropout bugs you: Ghost Dance on BOTH sets.)",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemVitalityTwo",
-                                                "note":  "<green>{PRIORITY #1:} Vitality II (Tier 4 â€” use Vitality I early). Free Life Regen."
+                                                "note":  "<green>{PRIORITY #1:} Vitality II (Tier 4 — use Vitality I early). Free Life Regen."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemCannibalismTwo",
-                                                "note":  "<green>{PRIORITY #2:} Cannibalism II (Tier 4 â€” use Cannibalism I Tier 3 early). Recover Life on kill."
+                                                "note":  "<green>{PRIORITY #2:} Cannibalism II (Tier 4 — use Cannibalism I Tier 3 early). Recover Life on kill."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemHerbalismTwo",
-                                                "note":  "<green>{PRIORITY #3:} Herbalism II (Tier 4 â€” use Herbalism I Tier 2 early). Stronger Life Flask recovery."
+                                                "note":  "<green>{PRIORITY #3:} Herbalism II (Tier 4 — use Herbalism I Tier 2 early). Stronger Life Flask recovery."
                                             }
                                         ]
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemWitheringPresence",
-                           "note":  "<bold>{SPIRIT #3 (30 Spirit â€” Enable on BOTH Weapon Sets I & II at 90+ Spirit!).}\nWorks UNARMED! 0-BUTTON automated Withered stacks (up to +50% Chaos Damage Taken on bosses!). Endgame Lineage BIS: Her Declaration (auto-Intimidate) or Seraph's Heart.",
+                           "note":  "<bold>{SPIRIT #3 (30 Spirit — Enable on BOTH Weapon Sets I & II at 90+ Spirit!).}\nWorks UNARMED! 0-BUTTON automated Withered stacks (up to +50% Chaos Damage Taken on bosses!). Endgame Lineage BIS: Her Declaration (auto-Intimidate) or Seraph's Heart.",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemPersistenceTwo",
-                                                "note":  "<green>{PRIORITY #1:} Prolonged Duration II (Tier 3 â€” use I early). Keeps max Wither stacks glued to bosses."
+                                                "note":  "<green>{PRIORITY #1:} Prolonged Duration II (Tier 3 — use I early). Keeps max Wither stacks glued to bosses."
                                             },
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemPrecisionTwo",
-                                                "note":  "<green>{PRIORITY #2:} Precision II (Tier 4 â€” use I early). Keeps Bow Hit Chance capped at 95-100%."
+                                                "note":  "<green>{PRIORITY #2:} Precision II (Tier 4 — use I early). Keeps Bow Hit Chance capped at 95-100%."
                                             }
                                         ]
                        },
                        {
                            "id":  "Metadata/Items/Gem/SkillGemAlchemistsBoon",
-                           "note":  "<bold>{SPIRIT #4 (30 Spirit â€” Tier 4! FREE on WEAPON SET II ONLY!).}\nBecause Herald of Plague & Wind Dancer only reserve on Set I, you have 60 FREE Spirit on Set II! Run Alchemist's Boon on Set II (or Both Sets if spare Spirit) for extra passive Flask Charges/sec + sharing flasks with your Lich friend in co-op!",
+                           "note":  "<bold>{SPIRIT #4 (30 Spirit — Tier 4! FREE on WEAPON SET II ONLY!).}\nBecause Herald of Plague & Wind Dancer only reserve on Set I, you have 60 FREE Spirit on Set II! Run Alchemist's Boon on Set II (or Both Sets if spare Spirit) for extra passive Flask Charges/sec + sharing flasks with your Lich friend in co-op!",
                            "supports":  [
                                             {
                                                 "id":  "Metadata/Items/Gems/SupportGemHerbalismTwo",
@@ -850,18 +859,18 @@ window.POE2_PRESETS_1_0 = [
                        }
                    ],
         "gear":  {
-                     "Weapon1":  "<bold>{WEAPON SET I â€” BOW & QUIVER (Physical DPS is KING!)}\nUses 14 Weapon Set I passive points: Master Fletching (#26-#28), Wrapped Quiver (#54-#56), Falcon Technique (#78-#81), Quick Fingers (#111-#114).\n<green>{Budget Early-Maps Unique (~1 Exalt): SLIVERTONGUE!}\nBuilt-in Fork + Pierce + Life/Mana Leech! Pair with flat Phys on Quiver (+64% scaled by tree!) & Rings -> blasts straight into T15 maps & lets you drop Fork on Poisonburst Arrow for Heft/Chaos Attunement!\n<green>{Rare Bow Breakpoints:}\nâ€¢ Lv 1-15: Crude Bow -> Shortbow (Socket Iron Runes!)\nâ€¢ Lv 16-35: Recurve Bow / Composite Bow (High % Phys + Flat Phys)\nâ€¢ Lv 36-55: Protector Bow / Twin Bow / Slivertongue\nâ€¢ Lv 72+ Endgame BiS: High-Phys Rare Cavalry Bow / Warbow (41 STR req)\n<red>{WARNING: Avoid Added Fire Damage on Bow/Quiver unless running Plaguefinger!}\n<green>{Quiver Priorities (Scaled +64% on Set I!):}\n1. +1 to +2 Level of Projectile Skills\n2. Added Physical Damage to Attacks (HUGE with Slivertongue!)\n3. Attack Speed, Bow Damage, Dexterity, Life/Res",
-                     "Weapon2":  "<bold>{WEAPON SET II â€” LEAVE MAIN HAND EMPTY (UNARMED)!}\nUses 14 Weapon Set II passive points: Intense Dose (#26-W2..#28-W2), Wasting (#54-W2..#56-W2), Material Solidification (#78-W2..#81-W2), Forager (#111-W2..#114-W2) = +42% Poison Duration + Gain 8% Extra Phys + Double Mana Flask Regen on Acidic Concoction!\nLeave Set II empty and bind Acidic Concoction to Set II ONLY for zero-button auto-swap.",
+                     "Weapon1":  "<bold>{WEAPON SET I — BOW & QUIVER (Physical DPS is KING!)}\nUses 14 Weapon Set I passive points: Master Fletching (#26-#28), Wrapped Quiver (#54-#56), Falcon Technique (#78-#81), Quick Fingers (#111-#114).\n<green>{Budget Early-Maps Unique (~1 Exalt): SLIVERTONGUE!}\nBuilt-in Fork + Pierce + Life/Mana Leech! Pair with flat Phys on Quiver (+64% scaled by tree!) & Rings -> blasts straight into T15 maps & lets you drop Fork on Poisonburst Arrow for Heft/Chaos Attunement!\n<green>{Rare Bow Breakpoints:}\n• Lv 1-15: Crude Bow -> Shortbow (Socket Iron Runes!)\n• Lv 16-35: Recurve Bow / Composite Bow (High % Phys + Flat Phys)\n• Lv 36-55: Protector Bow / Twin Bow / Slivertongue\n• Lv 72+ Endgame BiS: High-Phys Rare Cavalry Bow / Warbow (41 STR req)\n<red>{WARNING: Avoid Added Fire Damage on Bow/Quiver unless running Plaguefinger!}\n<green>{Quiver Priorities (Scaled +64% on Set I!):}\n1. +1 to +2 Level of Projectile Skills\n2. Added Physical Damage to Attacks (HUGE with Slivertongue!)\n3. Attack Speed, Bow Damage, Dexterity, Life/Res",
+                     "Weapon2":  "<bold>{WEAPON SET II — LEAVE MAIN HAND EMPTY (UNARMED)!}\nUses 14 Weapon Set II passive points: Intense Dose (#26-W2..#28-W2), Wasting (#54-W2..#56-W2), Material Solidification (#78-W2..#81-W2), Forager (#111-W2..#114-W2) = +42% Poison Duration + Gain 8% Extra Phys + Double Mana Flask Regen on Acidic Concoction!\nLeave Set II empty and bind Acidic Concoction to Set II ONLY for zero-button auto-swap.",
                      "Helm1":  "<bold>{HELMET (Pure Evasion or EV/ES)}\nPriorities: Maximum Life, High Evasion (scales Sustainable Practices Ele DR), Elemental Resistances, INT/STR if needed for gems, Accuracy.",
-                     "BodyArmour1":  "<bold>{BODY ARMOUR (Pure High-Evasion Base â€” HUGE Priority!)}\nBeastial Skin (#86) gives +100% Evasion from Body Armour, and Pathfinder Sustainable Practices turns 60% of Evasion into Elemental Damage Reduction!\nPriorities: Highest Evasion base you can equip, Life, Resistances, Spirit (endgame bonus).",
-                     "Gloves1":  "<bold>{GLOVES (2-Socket Evasion Base or Key Uniques)}\nRare Priorities: 2 Rune Sockets, Added Physical Damage to Attacks, Attack Speed, Life, Resistances, Accuracy.\n<green>{BiS Glove Runes:}\nâ€¢ Courtesan Mannan's Rune of Cruelty (+15-20% Magnitude of Damaging Ailments!)\nâ€¢ Greatwolf's Rune of Claws (Flat Added Physical Damage to Attacks)\n<green>{Top Endgame Uniques:}\nâ€¢ Snakebite (+1 Max Poison -> DOUBLED to +2 by Overwhelming Toxicity!)\nâ€¢ Plaguefinger (Lets Elemental damage contribute to Poison if you find a crazy Tri-Ele bow!)",
+                     "BodyArmour1":  "<bold>{BODY ARMOUR (Pure High-Evasion Base — HUGE Priority!)}\nBeastial Skin (#86) gives +100% Evasion from Body Armour, and Pathfinder Sustainable Practices turns 60% of Evasion into Elemental Damage Reduction!\nPriorities: Highest Evasion base you can equip, Life, Resistances, Spirit (endgame bonus).",
+                     "Gloves1":  "<bold>{GLOVES (2-Socket Evasion Base or Key Uniques)}\nRare Priorities: 2 Rune Sockets, Added Physical Damage to Attacks, Attack Speed, Life, Resistances, Accuracy.\n<green>{BiS Glove Runes:}\n• Courtesan Mannan's Rune of Cruelty (+15-20% Magnitude of Damaging Ailments!)\n• Greatwolf's Rune of Claws (Flat Added Physical Damage to Attacks)\n<green>{Top Endgame Uniques:}\n• Snakebite (+1 Max Poison -> DOUBLED to +2 by Overwhelming Toxicity!)\n• Plaguefinger (Lets Elemental damage contribute to Poison if you find a crazy Tri-Ele bow!)",
                      "Boots1":  "<bold>{BOOTS (Evasion Base)}\nPriorities: 20-35% Movement Speed (non-negotiable!), Life, Evasion, Elemental Resistances.\nEarly Unique Option: Corpsewade (triggers Decompose poison clouds while walking).",
                      "Amulet1":  "<bold>{AMULET}\nPriorities: +1 to +3 Level of Projectile Skills, Spirit (to hit 90-100+ Spirit for Withering Presence), Life, INT/STR to cover gem requirements, Resistances.\n<green>{Top Anoints:} Low Tolerance (if skipping), Escalating Toxins, or Lasting Toxins.",
                      "Ring1":  "<bold>{RING 1}\nPriorities: Added Physical Damage to Attacks (NO Added Fire!), Life, Elemental/Chaos Resistances, INT/STR/DEX, Mana on Kill or Mana Regen.",
                      "Ring2":  "<bold>{RING 2}\nPriorities: Cap all 3 Elemental Resistances at 75% by Act 3+, Added Physical Damage to Attacks (NO Added Fire!), Life, Chaos Res, Accuracy/Attributes.",
-                     "Belt1":  "<bold>{BELT â€” BIS BUDGET UNIQUE: RYSLATHA'S COIL (~1 Exalt, BUFFED IN 1.0!)}\n<green>{Ryslatha's Coil:} Massive MORE Maximum Physical Attack Damage (1.0 locked the min-damage downside at its best roll: 30%!). Poison keeps your highest rolls & Acidic Concoction banks them into infinite Necrotic Poison -> insane BiS damage belt!\n<green>{Rare Belt (While Leveling / If Res-Starved):}\nHigh Life, Resistances, STR, Increased Flask Charges Gained / Reduced Flask Charges Used, Charm Slots.",
-                     "Flask1":  "<bold>{FLASKS â€” CRITICAL FOR ACIDIC CONCOCTION!}\n<green>{Mana Flask (Your Acidic Concoction Ammo!):}\nALWAYS upgrade to the highest-tier Mana Flask! Roll:\nâ€¢ Prefix: Increased Charges Gained OR Reduced Charges Used OR Gains Charges per Second\nâ€¢ Suffix: Instant Recovery or Increased Recovery\n<green>{Life Flask:}\nRoll Instant Recovery on Low Life + Bleed/Corrupted Blood removal (Viridi's Boon #51 removes Poison & grants Onslaught!).",
-                     "Charm1":  "<bold>{CHARMS}\nPriorities: Thawing Charm (Freeze immunity â€” #1 priority!) + Stone Charm (Stun immunity) or Grounding/Dousing Charm. (Poison immunity comes free from Toxic Tolerance #74!)"
+                     "Belt1":  "<bold>{BELT — BIS BUDGET UNIQUE: RYSLATHA'S COIL (~1 Exalt, BUFFED IN 1.0!)}\n<green>{Ryslatha's Coil:} Massive MORE Maximum Physical Attack Damage (1.0 locked the min-damage downside at its best roll: 30%!). Poison keeps your highest rolls & Acidic Concoction banks them into infinite Necrotic Poison -> insane BiS damage belt!\n<green>{Rare Belt (While Leveling / If Res-Starved):}\nHigh Life, Resistances, STR, Increased Flask Charges Gained / Reduced Flask Charges Used, Charm Slots.",
+                     "Flask1":  "<bold>{FLASKS — CRITICAL FOR ACIDIC CONCOCTION!}\n<green>{Mana Flask (Your Acidic Concoction Ammo!):}\nALWAYS upgrade to the highest-tier Mana Flask! Roll:\n• Prefix: Increased Charges Gained OR Reduced Charges Used OR Gains Charges per Second\n• Suffix: Instant Recovery or Increased Recovery\n<green>{Life Flask:}\nRoll Instant Recovery on Low Life + Bleed/Corrupted Blood removal (Viridi's Boon #51 removes Poison & grants Onslaught!).",
+                     "Charm1":  "<bold>{CHARMS}\nPriorities: Thawing Charm (Freeze immunity — #1 priority!) + Stone Charm (Stun immunity) or Grounding/Dousing Charm. (Poison immunity comes free from Toxic Tolerance #74!)"
                  }
     },
     {
@@ -871,6 +880,15 @@ window.POE2_PRESETS_1_0 = [
         "className":  "Witch",
         "ascendancy":  "Witch3",
         "playstyle":  "Beginner-Friendly 2-Button Chaos DoT • Huge Energy Shield Tank",
+        "creator":  {
+                        "name":  "DEADRABB1T",
+                        "handle":  "@DEADR4BB1T",
+                        "youtube":  "https://www.youtube.com/@DEADR4BB1T",
+                        "guide":  "https://www.youtube.com/@DEADR4BB1T",
+                        "note":  "Starter template inspired by DEADRABB1T — watch their YouTube channel for full endgame ES/Chaos crafting and boss guides."
+                    },
+        "author":  "Build Forge 1.0 (Inspired by DEADRABB1T)",
+        "link":  "https://www.youtube.com/@DEADR4BB1T",
         "description":  "<bold>{PoE 2 1.0.0 Beginner-Friendly Chaos DoT Lich}\n• Map Clear: 2 Buttons (Contagion -> Essence Drain chains across entire screens + Rupture the Soul 25% HP Chaos pops!)\n• Bossing: Drop Dark Effigy totems + Despair + Essence Drain + Contagion (optional Soul Extraction for Decay burst).\n• Zero weapon-DPS brick walls — scales off Gem Level, +Chaos/Spell Levels, Chaos Damage, and massive Energy Shield.",
         "keywords":  [
                          "Chaos",
@@ -1133,6 +1151,15 @@ window.POE2_PRESETS_1_0 = [
         "className":  "Ranger",
         "ascendancy":  "Ranger1",
         "playstyle":  "Ultra-Fast Ranged Mapper • 1-Button Clear / 2-Button Boss",
+        "creator":  {
+                        "name":  "Fubgun",
+                        "handle":  "@Fubgun",
+                        "youtube":  "https://www.youtube.com/@Fubgun",
+                        "guide":  "https://www.youtube.com/@Fubgun",
+                        "note":  "Starter template inspired by Fubgun — check his YouTube channel for endgame Atlas strategies and Bow scaling."
+                    },
+        "author":  "Build Forge 1.0 (Inspired by Fubgun)",
+        "link":  "https://www.youtube.com/@Fubgun",
         "description":  "<bold>{PoE 2 1.0.0 Deadeye Lightning Arrow + Lightning Rod}\n• Map Clear: 1 Button (Lightning Arrow + Herald of Thunder zooms with Gathering Winds Tailwind + Endless Munitions).\n• Bossing: Drop Lightning Rods -> spam Lightning Arrow to trigger massive chaining bursts.",
         "keywords":  [
                          "Lightning",
@@ -1325,12 +1352,462 @@ window.POE2_PRESETS_1_0 = [
                  }
     },
     {
+        "id":  "infiltrator_traps",
+        "badge":  "1.0 New Class • Combo Traps",
+        "name":  "1.0 Shadow Infiltrator Traps (Concussive + Shrapnel + Frost)",
+        "className":  "Shadow",
+        "ascendancy":  "Shadow2",
+        "playstyle":  "Active Combo Trapper • Big Burst Detonations + Stealth",
+        "creator":  {
+                        "name":  "Fubgun",
+                        "handle":  "@Fubgun",
+                        "youtube":  "https://www.youtube.com/@Fubgun",
+                        "guide":  "https://www.youtube.com/watch?v=B0ZDPKvdfjo",
+                        "note":  "Inspired by Fubgun's 1.0 Shadow Infiltrator Traps launch guide — watch his YouTube for full combo pacing and endgame swaps."
+                    },
+        "author":  "Build Forge 1.0 (Inspired by Fubgun)",
+        "link":  "https://www.youtube.com/watch?v=B0ZDPKvdfjo",
+        "description":  "<bold>{PoE 2 1.0.0 Shadow Infiltrator — Combo Traps}\n• Playstyle: Active combo trapper (Shroud -> Frost/Shrapnel/Concussive Traps -> Detonate Trap).\n• Note: Higher button count than Bow/DoT starters, but strong burst and freeze control once weapon DPS & trap cooldowns come online.",
+        "keywords":  [
+                         "Trap",
+                         "Hazard",
+                         "Cooldown",
+                         "Evasion",
+                         "Energy Shield",
+                         "Cold",
+                         "Elemental",
+                         "Blind",
+                         "Area"
+                     ],
+        "attrWeights":  {
+                            "dex":  50,
+                            "int":  40,
+                            "str":  10
+                        },
+        "maxPoints":  123,
+        "ascendancyTargets":  [
+                                  {
+                                      "name":  "Target: The Lord's Labyrinth",
+                                      "note":  "Trial 1 (2 pts): Triggers Dart Traps whenever your Hazards detonate!"
+                                  },
+                                  {
+                                      "name":  "Expert Planning",
+                                      "note":  "Trial 2 (2 pts): +1 Cooldown Use & +30% Cooldown Recovery Rate for all Traps!"
+                                  },
+                                  {
+                                      "name":  "Leave No Trace",
+                                      "note":  "Trial 3 (2 pts): Fire area skills become Detonators + 20% MORE detonated damage."
+                                  },
+                                  {
+                                      "name":  "Stolen Sight",
+                                      "note":  "Trial 4 (2 pts): Blinded enemies have 30% reduced Crit + Stolen Sight buff."
+                                  }
+                              ],
+        "sharedTargets":  [
+                              {
+                                  "name":  "Step Like Mist",
+                                  "note":  "Act 1 speed: +4% MS, Mana Regen, +5 DEX/INT."
+                              },
+                              {
+                                  "name":  "Essence of the Mountain",
+                                  "note":  "Extra Cold damage + Freeze buildup for Frost/Concussive Traps."
+                              },
+                              {
+                                  "name":  "Mindful Awareness",
+                                  "note":  "+24% Evasion & +24% Energy Shield."
+                              },
+                              {
+                                  "name":  "Shimmering",
+                                  "note":  "Faster ES recharge + MS while on ES."
+                              },
+                              {
+                                  "name":  "Echoing Frost",
+                                  "note":  "+30% Elemental Damage after Chilling an enemy."
+                              },
+                              {
+                                  "name":  "Careful Planning",
+                                  "note":  "Huge Stealth-break Trap bonuses (Damage, Immobilisation, Ailments)!"
+                              },
+                              {
+                                  "name":  "Mechanical Genius",
+                                  "note":  "Up to +30% Life & Mana Regen from triggering Hazards."
+                              },
+                              {
+                                  "name":  "Engineering Enigma",
+                                  "note":  "+1 Cooldown Use on all Trap skills!"
+                              },
+                              {
+                                  "name":  "Catalytic Trigger",
+                                  "note":  "Recover Trap Cooldown uses on killing Ailment-affected mobs."
+                              },
+                              {
+                                  "name":  "Escalating Mayhem",
+                                  "note":  "Up to +50% increased Damage from triggering Hazards!"
+                              },
+                              {
+                                  "name":  "Efficient Contraptions",
+                                  "note":  "15% Surpassing chance for Hazards to Rearm."
+                              },
+                              {
+                                  "name":  "Subterfuge Mask",
+                                  "note":  "+1 Evasion per 1 ES on Equipped Helmet."
+                              },
+                              {
+                                  "name":  "Immaterial",
+                                  "note":  "+30% Evasion while you have ES."
+                              },
+                              {
+                                  "name":  "High Alert",
+                                  "note":  "+50% Evasion & +25% Stun Threshold on Full Life."
+                              }
+                          ],
+        "set1Targets":  [
+
+                        ],
+        "set2Targets":  [
+
+                        ],
+        "skills":  [
+                       {
+                           "name":  "Concussive Trap",
+                           "note":  "<bold>{LEVEL PRIORITY #1 — Main Trap Burst.}\nKeep weapon DPS upgraded every act (Attack-based Trap!).",
+                           "supports":  [
+                                            {
+                                                "name":  "Elemental Penetration",
+                                                "note":  "Priority #1: Merged 1.0 Elemental Penetration."
+                                            },
+                                            {
+                                                "name":  "Concentrated Area",
+                                                "note":  "Priority #2: Big boss AoE multiplier."
+                                            },
+                                            {
+                                                "name":  "Cold Attunement",
+                                                "note":  "Priority #3: Extra Cold damage."
+                                            },
+                                            {
+                                                "name":  "Cooldown Recovery II",
+                                                "note":  "Priority #4: Faster trap throws."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Shrapnel Trap",
+                           "note":  "<bold>{LEVEL PRIORITY #2 — Pack Clear & Combo Setup.}\nGreat early clear paired with Shroud.",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Wider explosion coverage."
+                                            },
+                                            {
+                                                "name":  "Rapid Attacks II",
+                                                "note":  "Priority #2: Faster throwing speed."
+                                            },
+                                            {
+                                                "name":  "Rearm II",
+                                                "note":  "Priority #3: Traps can rearm for extra detonations! (Use Rearm I early)."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Frost Trap",
+                           "note":  "<bold>{UTILITY / FREEZE SETUP}\nChills & freezes packs to trigger Echoing Frost + Herald of Ice.",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Wider freeze zone."
+                                            },
+                                            {
+                                                "name":  "Prolonged Duration II",
+                                                "note":  "Priority #2: Longer chill ground."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Detonate Trap",
+                           "note":  "<bold>{DETONATOR}\nTriggers armed traps cleanly in sequence.",
+                           "supports":  [
+                                            {
+                                                "name":  "Cooldown Recovery II",
+                                                "note":  "Priority #1: Always ready."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Herald of Ice",
+                           "note":  "<bold>{SPIRIT #1 (30 Spirit) — Shatter Explosions.}\nHuge pack clear once Frost/Concussive Traps chill/freeze.",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Bigger shatter chains."
+                                            },
+                                            {
+                                                "name":  "Deadly Herald",
+                                                "note":  "Priority #2: Stronger shatters."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Ghost Dance",
+                           "note":  "<bold>{SPIRIT #2 (30 Spirit) — Hybrid EV/ES Sustain.}\nRecovers ES based on Evasion whenever hit.",
+                           "supports":  [
+                                            {
+                                                "name":  "Vitality II",
+                                                "note":  "Priority #1: Passive Life Regen."
+                                            }
+                                        ]
+                       }
+                   ],
+        "gear":  {
+                     "Weapon1":  "<bold>{HIGH-DPS DAGGER / CLAW + OFFHAND}\nTrap attack damage scales directly off weapon DPS! Always socket Iron/Elemental Runes and upgrade weapon every 10 levels. Keep Hit Chance near 95-100%!",
+                     "Helm1":  "<bold>{HELMET (Pure High Energy Shield Base!)}\nSubterfuge Mask gives +1 Evasion per 1 ES on Helmet!",
+                     "BodyArmour1":  "<bold>{BODY ARMOUR (High Evasion / EV+ES Base)}\nHigh Evasion/ES, Life, Resistances, Spirit.",
+                     "Gloves1":  "<bold>{GLOVES}\nFlat Physical/Cold Damage, Attack Speed, Accuracy, Life, Resistances.",
+                     "Boots1":  "<bold>{BOOTS}\n25-35% Movement Speed, Life, Evasion/ES, Resistances.",
+                     "Amulet1":  "<bold>{AMULET}\n+2-3 Skill Levels, Spirit, Life, Resistances, Accuracy/Attributes.",
+                     "Ring1":  "<bold>{RING 1}\nFlat Damage, Accuracy, Life, Elemental Resistances.",
+                     "Ring2":  "<bold>{RING 2}\nCap 75% Elemental Resistances, Chaos Res, Life.",
+                     "Belt1":  "<bold>{BELT}\nHigh Life, Resistances, STR, Charm Slots.",
+                     "Flask1":  "<bold>{FLASKS}\nInstant Life Flask + Mana Flask.",
+                     "Charm1":  "<bold>{CHARMS}\nThawing Charm + Stone Charm."
+                 }
+    },
+    {
+        "id":  "assassin_poison_dagger",
+        "badge":  "1.0 New Class • High-Ceiling Melee Poison",
+        "name":  "1.0 Shadow Assassin Poison Dagger (Viper Strike + Pestilent Volley)",
+        "className":  "Shadow",
+        "ascendancy":  "Shadow1",
+        "playstyle":  "Fast Melee/Stealth Assassin • High Boss Ceiling (Active Rotation)",
+        "creator":  {
+                        "name":  "GuyThatDies",
+                        "handle":  "@GuyThatDies",
+                        "youtube":  "https://www.youtube.com/@GuyThatDies",
+                        "guide":  "https://www.youtube.com/watch?v=99jS_qMPkX8",
+                        "note":  "Inspired by GuyThatDies's 1.0 Poison Dagger Shadow speedrun/starter guide — watch his YouTube for stealth rotation timing!"
+                    },
+        "author":  "Build Forge 1.0 (Inspired by GuyThatDies)",
+        "link":  "https://www.youtube.com/watch?v=99jS_qMPkX8",
+        "description":  "<bold>{PoE 2 1.0.0 Shadow Assassin — Poison Dagger}\n• Playstyle: High-speed melee/dagger poison assassin using Lethal Venom (re-inflicts expired poisons as 16s Necrotic Poisons!) + Viper Strike + Pestilent Volley + Shroud.\n• Active multi-button boss combo with very high single-target scaling.",
+        "keywords":  [
+                         "Poison",
+                         "Necrotic",
+                         "Dagger",
+                         "Chaos",
+                         "Attack Speed",
+                         "Evasion",
+                         "Energy Shield",
+                         "Movement"
+                     ],
+        "attrWeights":  {
+                            "dex":  55,
+                            "int":  35,
+                            "str":  10
+                        },
+        "maxPoints":  123,
+        "ascendancyTargets":  [
+                                  {
+                                      "name":  "Lethal Venom",
+                                      "note":  "Trial 1 (2 pts): Poisons deal damage 30% faster + 50% chance to re-inflict as 16s Necrotic Poison!"
+                                  },
+                                  {
+                                      "name":  "Reaper's Touch",
+                                      "note":  "Trial 2 (2 pts): 15% MORE Damage vs Rares & Uniques + Reaper's Touch stacks."
+                                  },
+                                  {
+                                      "name":  "Soul Collector",
+                                      "note":  "Trial 3 (2 pts): Killstreak snowballing while mapping."
+                                  },
+                                  {
+                                      "name":  "Into the Shadows",
+                                      "note":  "Trial 4 (2 pts): Grants Into The Shadows stealth defensive/offensive tech."
+                                  }
+                              ],
+        "sharedTargets":  [
+                              {
+                                  "name":  "Step Like Mist",
+                                  "note":  "Movement Speed + Mana Regen + DEX/INT."
+                              },
+                              {
+                                  "name":  "Mindful Awareness",
+                                  "note":  "+24% Evasion & +24% ES."
+                              },
+                              {
+                                  "name":  "Shimmering",
+                                  "note":  "Movement Speed on ES + Evasion."
+                              },
+                              {
+                                  "name":  "Agile Succession",
+                                  "note":  "+6% Attack Speed + 30% Evasion after hitting."
+                              },
+                              {
+                                  "name":  "Low Tolerance",
+                                  "note":  "+60% Poison Magnitude on fresh targets — massive clear!"
+                              },
+                              {
+                                  "name":  "Crippling Toxins",
+                                  "note":  "+25% Poison Magnitude + Maim on Poisoned enemies."
+                              },
+                              {
+                                  "name":  "Leeching Toxins",
+                                  "note":  "+30% Poison Magnitude + 3% Life on killing Poisoned enemy!"
+                              },
+                              {
+                                  "name":  "Infused Edge",
+                                  "note":  "+15% Poison Duration + 2% Mana on Necrotic Poison kill!"
+                              },
+                              {
+                                  "name":  "Escalating Toxins",
+                                  "note":  "Up to +100% Poison Duration!"
+                              },
+                              {
+                                  "name":  "Building Toxins",
+                                  "note":  "+1 Max Poison stack."
+                              },
+                              {
+                                  "name":  "Instilled Venom",
+                                  "note":  "Auto-Wither on hit per Necrotic Poison on target!"
+                              },
+                              {
+                                  "name":  "Blighted Blade",
+                                  "note":  "50% chance to Wither on Ambushing Dagger hits."
+                              },
+                              {
+                                  "name":  "Perandus Heirloom",
+                                  "note":  "+0.4m Dagger Strike Range & Projectile Speed."
+                              },
+                              {
+                                  "name":  "Subterfuge Mask",
+                                  "note":  "+1 Evasion per 1 ES on Helmet."
+                              }
+                          ],
+        "set1Targets":  [
+
+                        ],
+        "set2Targets":  [
+
+                        ],
+        "skills":  [
+                       {
+                           "name":  "Viper Strike",
+                           "note":  "<bold>{LEVEL PRIORITY #1 — Main Melee Poison Applicator.}\nFast dagger strikes that feed Lethal Venom's 16s Necrotic Poison procs!",
+                           "supports":  [
+                                            {
+                                                "name":  "Deadly Poison II",
+                                                "note":  "Priority #1: 100% MORE Poison Magnitude."
+                                            },
+                                            {
+                                                "name":  "Swift Affliction II",
+                                                "note":  "Priority #2: 30% MORE Poison Magnitude."
+                                            },
+                                            {
+                                                "name":  "Bursting Plague",
+                                                "note":  "Priority #3: AoE Plague Burst explosions on kill."
+                                            },
+                                            {
+                                                "name":  "Rapid Attacks II",
+                                                "note":  "Priority #4: Faster striking feel."
+                                            },
+                                            {
+                                                "name":  "Heft",
+                                                "note":  "Priority #5: +30% more max Physical damage."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Pestilent Volley",
+                           "note":  "<bold>{LEVEL PRIORITY #2 — Gas Cloud & Clear Burst.}\nCreates Poisonous Gas Clouds (supports Cloud Of Vipers!).",
+                           "supports":  [
+                                            {
+                                                "name":  "Deadly Poison II",
+                                                "note":  "Priority #1: 100% MORE Poison Magnitude."
+                                            },
+                                            {
+                                                "name":  "Cloud Of Vipers",
+                                                "note":  "Priority #2 (NEW 1.0): Vipers bite & slow enemies 30% inside your cloud!"
+                                            },
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #3: Wider cloud coverage."
+                                            },
+                                            {
+                                                "name":  "Prolonged Duration II",
+                                                "note":  "Priority #4: Longer clouds."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Despair",
+                           "note":  "<bold>{BOSS CURSE (-Chaos Res)}\nCast once on bosses.",
+                           "supports":  [
+                                            {
+                                                "name":  "Cursed Ground",
+                                                "note":  "Priority #1: Instant zone."
+                                            },
+                                            {
+                                                "name":  "Heightened Curse",
+                                                "note":  "Priority #2: Stronger -Chaos Res."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Herald of Plague",
+                           "note":  "<bold>{SPIRIT #1 (30 Spirit) — Poison Proliferation.}\nSpreads poisons across packs.",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Huge spread radius."
+                                            },
+                                            {
+                                                "name":  "Deadly Herald",
+                                                "note":  "Priority #2: More Herald damage."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Ghost Dance",
+                           "note":  "<bold>{SPIRIT #2 (30 Spirit) — Hybrid EV/ES Recovery.}\nHuge melee survivability.",
+                           "supports":  [
+                                            {
+                                                "name":  "Vitality II",
+                                                "note":  "Priority #1: Life Regen."
+                                            },
+                                            {
+                                                "name":  "Cannibalism II",
+                                                "note":  "Priority #2: Life on kill."
+                                            }
+                                        ]
+                       }
+                   ],
+        "gear":  {
+                     "Weapon1":  "<bold>{HIGH-PHYSICAL / CHAOS DAGGER}\nPoison scales off Physical + Chaos DPS! Socket Iron Runes (+20% Phys). Look for % Phys, Flat Phys/Chaos, Attack Speed, +Melee Skills.",
+                     "Helm1":  "<bold>{HELMET (Pure Energy Shield Base)}\nSubterfuge Mask turns Helmet ES into massive Evasion!",
+                     "BodyArmour1":  "<bold>{BODY ARMOUR (High Evasion / EV+ES)}\nHigh Evasion/ES, Life, Resistances, Spirit.",
+                     "Gloves1":  "<bold>{GLOVES (2-Socket Base)}\nFlat Phys, Attack Speed, Life, Res + Courtesan Mannan's Rune of Cruelty (+15-20% Ailment Mag!).",
+                     "Boots1":  "<bold>{BOOTS}\n25-35% Movement Speed, Life, Evasion/ES, Resistances.",
+                     "Amulet1":  "<bold>{AMULET}\n+2-3 Melee Skills, Spirit, Life, Resistances.",
+                     "Ring1":  "<bold>{RING 1}\nFlat Physical Damage, Life, Accuracy, Resistances.",
+                     "Ring2":  "<bold>{RING 2}\nCap 75% Elemental Res, Chaos Res, Life.",
+                     "Belt1":  "<bold>{BELT — Ryslatha's Coil (~1 Exalt BiS!)}\nMassive MORE Max Physical Attack Damage (buffed in 1.0!).",
+                     "Flask1":  "<bold>{FLASKS}\nInstant Life Flask + Mana Flask.",
+                     "Charm1":  "<bold>{CHARMS}\nThawing Charm + Stone Charm."
+                 }
+    },
+    {
         "id":  "duelist_bleed_cyclone",
         "badge":  "1.0 New Class • Spin-to-Win Bleed",
         "name":  "1.0 Master at Arms Bleed (Cyclone + Perforate + Herald of Blood)",
         "className":  "Duelist",
         "ascendancy":  "Duelist1",
         "playstyle":  "Mobile Melee Bleed DoT • Spin-to-Win Clear + Perforate Bosses",
+        "creator":  {
+                        "name":  "ronarray",
+                        "handle":  "@ronarray",
+                        "youtube":  "https://www.youtube.com/@ronarray",
+                        "guide":  "https://www.youtube.com/@ronarray",
+                        "note":  "Inspired by ronarray's 1.0 Cyclone Master at Arms series — check his YouTube for endgame multi-weapon-set combos!"
+                    },
+        "author":  "Build Forge 1.0 (Inspired by ronarray)",
+        "link":  "https://www.youtube.com/@ronarray",
         "description":  "<bold>{PoE 2 1.0.0 Duelist Master at Arms — Bleed Cyclone}\n• Map Clear: Hold Cyclone + Herald of Blood for smooth bleed explosions.\n• Bossing: Perforate + Bleeding Aggravate for big Physical DoT chunks + Blood Loss Leech.",
         "keywords":  [
                          "Bleeding",
@@ -1352,11 +1829,11 @@ window.POE2_PRESETS_1_0 = [
         "ascendancyTargets":  [
                                   {
                                       "name":  "Manifold Master",
-                                      "note":  "Trial 1: Free Weapon Mastery + reduced attribute reqs + extra Weapon Set points!"
+                                      "note":  "Trial 1 (2 pts): Free Weapon Mastery + reduced attribute reqs + extra Weapon Set points!"
                                   },
                                   {
                                       "name":  "Traditions of Combat",
-                                      "note":  "Trial 2: Pick Vaal Artefacts (Aggravate Bleeding on hit!) or Karui Artefacts (+200 Life & Guard)."
+                                      "note":  "Trials 2-3 (4 pts): Pick Vaal Artefacts (Aggravate Bleeding on hit!) or Karui Artefacts (+200 Life & Guard)."
                                   }
                               ],
         "sharedTargets":  [
@@ -1491,6 +1968,237 @@ window.POE2_PRESETS_1_0 = [
                      "Belt1":  "<bold>{BELT — Ryslatha's Coil (~1 Exalt BiS!)}\nMassive MORE Max Physical Damage (buffed in 1.0!) — BiS for Bleed! Rare Belt w/ Life + Res while leveling.",
                      "Flask1":  "<bold>{FLASKS}\nInstant Life Flask + Mana Flask.",
                      "Charm1":  "<bold>{CHARMS}\nThawing Charm (Freeze Immunity) + Stone Charm (Stun Immunity)."
+                 }
+    },
+    {
+        "id":  "warrior_smith_slams",
+        "badge":  "HC-Safe Tank • Beginner Melee",
+        "name":  "1.0 Warrior Smith of Kitava (Rolling Slam + Boneshatter + Hammer)",
+        "className":  "Warrior",
+        "ascendancy":  "Warrior3",
+        "playstyle":  "Ultra-Tanky Melee Slammer • Easy 90% All-Res + Big Bonks",
+        "creator":  {
+                        "name":  "Zizaran",
+                        "handle":  "@Zizaran",
+                        "youtube":  "https://www.youtube.com/@Zizaran",
+                        "guide":  "https://www.youtube.com/@Zizaran",
+                        "note":  "Inspired by Zizaran's HC-safe Warrior philosophy — visit his YouTube for beginner survival checklists and boss mechanics!"
+                    },
+        "author":  "Build Forge 1.0 (HC-Safe Warrior inspired by Zizaran)",
+        "link":  "https://www.youtube.com/@Zizaran",
+        "description":  "<bold>{PoE 2 1.0.0 Warrior — Smith of Kitava Slams}\n• Ultra-forgiving tank: Coal Stoker + Forged in Flame + Tantalum Alloy makes capping 80-90% ALL Elemental Resistances effortless!\n• Clear: Rolling Slam -> Boneshatter explodes whole packs + Herald of Ash.\n• Bosses: Infernal Cry -> Earthshatter / Hammer of the Gods massive bonks.",
+        "keywords":  [
+                         "Slam",
+                         "Melee",
+                         "Physical",
+                         "Fire",
+                         "Armour",
+                         "Life",
+                         "Area",
+                         "Stun",
+                         "Strength",
+                         "Aftershock"
+                     ],
+        "attrWeights":  {
+                            "dex":  10,
+                            "int":  10,
+                            "str":  80
+                        },
+        "maxPoints":  123,
+        "ascendancyTargets":  [
+                                  {
+                                      "name":  "Coal Stoker",
+                                      "note":  "Trial 1 (2 pts): Fire Resistance also grants Cold & Lightning Res at 50% — easiest gearing in PoE 2!"
+                                  },
+                                  {
+                                      "name":  "Forged in Flame",
+                                      "note":  "Trial 2 (2 pts): Max Fire Res also raises Max Cold & Lightning Res!"
+                                  },
+                                  {
+                                      "name":  "Smith's Masterwork",
+                                      "note":  "Trial 3 (1 pt): Equip a high-Armour NORMAL (White) Body Armour to unlock insane Kitava forge bonuses!"
+                                  },
+                                  {
+                                      "name":  "Tantalum Alloy",
+                                      "note":  "Trial 3 (1 pt): +75% Fire Resistance on Body Armour (+37.5% Cold/Light via Coal Stoker!)."
+                                  },
+                                  {
+                                      "name":  "Kitavan Engraving",
+                                      "note":  "Trial 4 (1 pt): +15% increased Maximum Life on Body Armour!"
+                                  },
+                                  {
+                                      "name":  "Molten Symbol",
+                                      "note":  "Trial 4 (1 pt): 25% of Physical Hit Damage taken as Fire Damage (mitigated by 85-90% Fire Res!)."
+                                  }
+                              ],
+        "sharedTargets":  [
+                              {
+                                  "name":  "Brutal",
+                                  "note":  "Act 1 opener: +16% Melee Damage, Stun Buildup & +10 STR."
+                              },
+                              {
+                                  "name":  "Relentless",
+                                  "note":  "+15% Armour, Life Regen & +10 STR."
+                              },
+                              {
+                                  "name":  "Smash",
+                                  "note":  "+20% Melee Damage (+40% vs Heavy Stunned!)."
+                              },
+                              {
+                                  "name":  "Devastation",
+                                  "note":  "+15% Attack Area Damage & +12% Attack AoE."
+                              },
+                              {
+                                  "name":  "Sturdy Metal",
+                                  "note":  "+80% Armour from Body Armour — massive with Smith's Masterwork!"
+                              },
+                              {
+                                  "name":  "Titan's Determination",
+                                  "note":  "+25% Stun Threshold & Life Regen while moving."
+                              },
+                              {
+                                  "name":  "Burning Strikes",
+                                  "note":  "Gain 12% of Physical Damage as Extra Fire Damage!"
+                              },
+                              {
+                                  "name":  "Burn Away",
+                                  "note":  "+15% Fire Damage & 10% Fire Penetration."
+                              },
+                              {
+                                  "name":  "Battle-hardened",
+                                  "note":  "Reduced Crit Damage taken + Armour/Evasion."
+                              },
+                              {
+                                  "name":  "Blade Catcher",
+                                  "note":  "Defend with 200% Armour vs Crits + 15 STR."
+                              },
+                              {
+                                  "name":  "Polished Iron",
+                                  "note":  "+25% Armour & Stun Threshold from Armour."
+                              },
+                              {
+                                  "name":  "Beef",
+                                  "note":  "+25 Strength (massive Life + Giant's Blood / 2H Mace reqs)."
+                              },
+                              {
+                                  "name":  "Hard to Kill",
+                                  "note":  "40% Flask Life Recovery & Life Regen."
+                              },
+                              {
+                                  "name":  "Hale Heart",
+                                  "note":  "+15% Life Recovery rate."
+                              },
+                              {
+                                  "name":  "The Molten One's Gift",
+                                  "note":  "+10% Fire Res (+5% Cold/Light!) + Armour Break increases Fire Damage Taken!"
+                              }
+                          ],
+        "set1Targets":  [
+
+                        ],
+        "set2Targets":  [
+
+                        ],
+        "skills":  [
+                       {
+                           "name":  "Rolling Slam",
+                           "note":  "<bold>{LEVEL PRIORITY #1 — Mobile Stun & Slam Opener.}\nPrimes mobs for Boneshatter explosions.",
+                           "supports":  [
+                                            {
+                                                "name":  "Fist of War II",
+                                                "note":  "Priority #1: Massive AoE & damage boost (upgrade to III at Tier 5!)."
+                                            },
+                                            {
+                                                "name":  "Aftershock II",
+                                                "note":  "Priority #2: Chance to slam twice!"
+                                            },
+                                            {
+                                                "name":  "Heavy Swing",
+                                                "note":  "Priority #3: Huge MORE Melee Physical damage."
+                                            },
+                                            {
+                                                "name":  "Fire Attunement",
+                                                "note":  "Priority #4: Extra Fire damage."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Boneshatter",
+                           "note":  "<bold>{LEVEL PRIORITY #2 — Pack Explosion Finisher.}\nHit any Primed for Stun enemy to detonate the entire screen!",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Huge shockwave radius."
+                                            },
+                                            {
+                                                "name":  "Heavy Swing",
+                                                "note":  "Priority #2: Bigger explosions."
+                                            },
+                                            {
+                                                "name":  "Brutality II",
+                                                "note":  "Priority #3: Pure Physical burst."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Hammer of the Gods",
+                           "note":  "<bold>{BOSS NUKE}\nUse right after Infernal Cry for insane boss chunks!",
+                           "supports":  [
+                                            {
+                                                "name":  "Fist of War III",
+                                                "note":  "Priority #1: Gigantic slam multiplier."
+                                            },
+                                            {
+                                                "name":  "Heft",
+                                                "note":  "Priority #2: +30% more max Physical damage."
+                                            },
+                                            {
+                                                "name":  "Concentrated Area",
+                                                "note":  "Priority #3: Huge single-target AoE damage."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Infernal Cry",
+                           "note":  "<bold>{WARCRY BUFF}\nEmpowers your next Slam with massive extra Fire damage + corpse pops.",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Wider warcry."
+                                            },
+                                            {
+                                                "name":  "Prolonged Duration II",
+                                                "note":  "Priority #2: Longer buff."
+                                            }
+                                        ]
+                       },
+                       {
+                           "name":  "Herald of Ash",
+                           "note":  "<bold>{SPIRIT #1 (30 Spirit) — Overkill Fire Ignites.}\nSpreads overkill slam damage across packs.",
+                           "supports":  [
+                                            {
+                                                "name":  "Magnified Area II",
+                                                "note":  "Priority #1: Bigger overkill burn radius."
+                                            },
+                                            {
+                                                "name":  "Vitality II",
+                                                "note":  "Priority #2: Free Life Regen."
+                                            }
+                                        ]
+                       }
+                   ],
+        "gear":  {
+                     "Weapon1":  "<bold>{HIGH-PHYSICAL 2H MACE (Socket 2x Iron Runes!)}\nUpgrade your 2H Mace every act! Priorities: % Physical Damage, Flat Physical Damage, +Melee Skills, Attack Speed, Strength.",
+                     "Helm1":  "<bold>{HELMET (High Armour Base)}\nMaximum Life, Fire Resistance (scales ALL 3 Res via Coal Stoker!), Strength, Armour.",
+                     "BodyArmour1":  "<bold>{BODY ARMOUR — NORMAL (WHITE) HIGH-ARMOUR BASE!}\nOnce you take Smith's Masterwork (Trial 3), equip the highest-Armour NORMAL (White) chest with 20% Quality & 2 Rune Sockets — Smith's Masterwork gives +200 Armour per Notable + 75% Fire Res + 15% Life + 25% Phys-as-Fire!",
+                     "Gloves1":  "<bold>{GLOVES (Armour Base)}\nFlat Physical Damage, Life, Fire Resistance, Strength, Accuracy.",
+                     "Boots1":  "<bold>{BOOTS (Armour Base)}\n25-35% Movement Speed, Maximum Life, Fire Res, Armour.",
+                     "Amulet1":  "<bold>{AMULET}\n+2-3 Melee Skills, Maximum Life, Strength, Fire Res, Spirit.",
+                     "Ring1":  "<bold>{RING 1}\nFlat Physical Damage, Maximum Life, Fire Resistance, Life Leech.",
+                     "Ring2":  "<bold>{RING 2}\nStack Fire Resistance + Chaos Res, Maximum Life, Strength.",
+                     "Belt1":  "<bold>{BELT}\nHigh Life, Strength, Fire/Chaos Resistance, Charm Slots (or Ryslatha's Coil for endgame boss DPS!).",
+                     "Flask1":  "<bold>{FLASKS}\nInstant Life Flask + Mana Flask.",
+                     "Charm1":  "<bold>{CHARMS}\nThawing Charm + Stone Charm."
                  }
     }
 ];

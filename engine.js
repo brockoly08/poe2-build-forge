@@ -587,6 +587,7 @@
       ascendancy: ascId,
       startKey,
       ascStartKey,
+      creator: bp.creator || null,
     };
   }
 
@@ -850,6 +851,7 @@ RETURN ONLY VALID JSON MATCHING THIS EXACT STRUCTURE:
       `# ${bf.name}`,
       ``,
       `> **Class / Ascendancy:** ${compiled.className} (\`${bf.ascendancy}\`)`,
+      ...(compiled.creator ? [`> **Inspired by:** [${compiled.creator.name} (${compiled.creator.handle})](${compiled.creator.youtube}) — ${compiled.creator.note}`] : []),
       `> **Points:** ${st.shared} Shared + ${st.set1} Set I / ${st.set2} Set II (**${st.activePerSet} active pts/set**) + **${st.asc}/8** Ascendancy`,
       `> **Install:** Copy the downloaded \`.build\` file into \`Documents\\My Games\\Path of Exile 2\\BuildPlanner\\\`.`,
       ``,
