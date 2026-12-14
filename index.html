@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE 2 1.0 Build Forge — Annotated .build Generator &amp; Validator</title>
+  <meta name="description" content="Free Path of Exile 2 (1.0.0) in-game .build generator &amp; validator. Annotated #1–#123 passive order, dual Weapon Set splits, verified 1.0 gems, curated starters, and zero-hallucination AI custom build compiler." />
+
+  <!-- OpenGraph / Discord / Reddit Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://brockoly08.github.io/poe2-build-forge/" />
+  <meta property="og:title" content="PoE 2 1.0 Build Forge — Annotated .build Generator &amp; Validator" />
+  <meta property="og:description" content="Free tool for Path of Exile 2 1.0: generate annotated #1–#123 in-game .build files with dual Weapon Set splits, verified 1.0 supports, curated starters, and an AI custom build compiler." />
+  <meta property="og:image" content="https://brockoly08.github.io/poe2-build-forge/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- X (Twitter) Card Preview -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PoE 2 1.0 Build Forge — Free Annotated .build Generator" />
+  <meta name="twitter:description" content="Generate 100% validated PoE 2 1.0 in-game .build files (#1–#123 hover order, dual Weapon Sets, live 1.0 gems &amp; free AI bridge)." />
+  <meta name="twitter:image" content="https://brockoly08.github.io/poe2-build-forge/og-preview.png" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c99742'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Segoe UI,Arial' font-weight='900' font-size='36' fill='%23110d06'%3E2%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">2</div>
+      <div>
+        <h1>PoE 2 1.0 Build Forge</h1>
+        <div class="sub">Official 1.0.0 Tree (4,987 Nodes) • Live 1.0 Gems • Dual Weapon Set & Unlock-Constraint Validator</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button class="btn btn-primary" id="btnDownloadBuild">Download .build</button>
+      <button class="btn btn-emerald" id="btnDownloadGuide">Download .md Guide</button>
+      <button class="btn" id="btnCopyJson">Copy .build JSON</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="tabs">
+        <div class="tab active" data-tab="presets">1.0 Starters</div>
+        <div class="tab" data-tab="ai">AI Generator</div>
+        <div class="tab" data-tab="audit">Audit .build</div>
+      </div>
+
+      <!-- TAB 1: CURATED 1.0 PRESETS -->
+      <div class="tab-body active" id="tab-presets">
+        <p class="helper">Pick a curated <strong>PoE 2 1.0</strong> build below — every passive is numbered <code>#1</code>–<code>#123</code> with DEX/INT/STR choices, dual Weapon Set splits, and verified 1.0 Tier II–V supports. Click any notable on the right-hand tree canvas to customize!</p>
+        <div id="presetList" style="display:flex;flex-direction:column;gap:10px;"></div>
+      </div>
+
+      <!-- TAB 2: HYBRID AI BUILD GENERATOR -->
+      <div class="tab-body" id="tab-ai">
+        <p class="helper">Create a custom annotated <code>.build</code> file for <strong>any</strong> class or skill. AI chooses the strategy &amp; notes; our local 1.0 engine handles exact IDs, legal connectivity, <code>unlockConstraint</code> capstones, and schema validation — <strong>zero hallucinated nodes</strong>.</p>
+
+        <div class="row2">
+          <div class="field">
+            <label for="aiClass">Class</label>
+            <select id="aiClass"></select>
+          </div>
+          <div class="field">
+            <label for="aiAsc">Ascendancy</label>
+            <select id="aiAsc"></select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="aiSkill">Main Skill(s)</label>
+          <input id="aiSkill" type="text" placeholder="e.g., Essence Drain + Contagion, or Fire Totems, or Gas Arrow" />
+        </div>
+
+        <div class="field">
+          <label for="aiStyle">Playstyle / Preferences</label>
+          <input id="aiStyle" type="text" placeholder="e.g., Low-button DoT, beginner friendly, high defense" />
+        </div>
+
+        <div class="step-box">
+          <h4>Step 1 — Free Copy-Paste Bridge (ChatGPT / Claude / Gemini)</h4>
+          <p class="helper">Copies a grounded prompt pre-loaded with this class's real 1.0.0 Ascendancy &amp; nearby Notables so any AI outputs a clean JSON blueprint.</p>
+          <button class="btn btn-primary" id="btnCopyPrompt">Copy Grounded AI Prompt</button>
+        </div>
+
+        <div class="step-box">
+          <h4>Step 2 — Paste AI JSON Reply &amp; Compile</h4>
+          <textarea id="aiJsonInput" placeholder='Paste the JSON block returned by ChatGPT / Claude / Gemini here...'></textarea>
+          <button class="btn btn-emerald" id="btnCompileAi">Compile &amp; Validate .build</button>
+        </div>
+
+        <details class="step-box">
+          <summary style="cursor:pointer;font-size:12.5px;font-weight:700;color:var(--gold);">Optional: Direct Gemini API (BYOK — Runs in Browser)</summary>
+          <p class="helper" style="margin-top:8px;">Skip copy/paste by entering your own Gemini API key (stored only in your browser).</p>
+          <div class="field">
+            <label for="geminiKey">Gemini API Key</label>
+            <input id="geminiKey" type="password" placeholder="AIza..." />
+          </div>
+          <button class="btn btn-primary" id="btnDirectGemini">Generate Directly with Gemini</button>
+        </details>
+      </div>
+
+      <!-- TAB 3: .BUILD FILE AUDITOR & FIXER -->
+      <div class="tab-body" id="tab-audit">
+        <p class="helper">Drop any existing PoE 2 <code>.build</code> file to check for disconnected nodes, <code>mastery_*</code> bugs, <code>unlockConstraint</code> capstones, hidden <code>level_interval</code> gates, or removed 0.x supports.</p>
+        <div class="dropzone" id="dropzone">
+          Drop a <strong>.build</strong> file here, or click to browse
+          <input type="file" id="fileInput" accept=".build,.json" style="display:none;" />
+        </div>
+        <div class="field">
+          <label for="auditPaste">Or paste raw .build JSON</label>
+          <textarea id="auditPaste" placeholder='{ "name": "...", "passives": [...] }'></textarea>
+        </div>
+        <div class="row2">
+          <button class="btn btn-primary" id="btnRunAudit">Inspect &amp; Validate</button>
+          <button class="btn btn-emerald" id="btnFixIntervals">Fix level_interval -> [1,100]</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT MAIN WORKSPACE -->
+    <main class="main">
+      <!-- Validation & Stats Summary -->
+      <section class="val-card">
+        <div class="val-header">
+          <div class="val-title" id="activeBuildName">Loading build...</div>
+          <div class="pills" id="valPills"></div>
+        </div>
+        <ul class="msg-list err" id="valErrors" style="display:none;"></ul>
+        <ul class="msg-list warn" id="valWarnings" style="display:none;"></ul>
+      </section>
+
+      <!-- Interactive Passive Tree Canvas -->
+      <section class="canvas-wrap">
+        <canvas id="treeCanvas"></canvas>
+        <div class="canvas-controls">
+          <button class="btn btn-sm" id="btnFitTree">Fit Build</button>
+          <button class="btn btn-sm" id="btnZoomIn">+</button>
+          <button class="btn btn-sm" id="btnZoomOut">-</button>
+        </div>
+        <div class="canvas-legend">
+          <span class="leg-item"><span class="dot" style="background:var(--gold)"></span>Shared</span>
+          <span class="leg-item"><span class="dot" style="background:var(--emerald)"></span>Weapon Set I</span>
+          <span class="leg-item"><span class="dot" style="background:var(--violet)"></span>Weapon Set II</span>
+          <span class="leg-item"><span class="dot" style="background:var(--amber)"></span>Ascendancy</span>
+          <span class="leg-item" style="color:#cbd5e1;">Tip: Hover nodes for #1–#123 notes • Scroll to zoom • Drag to pan</span>
+        </div>
+        <div class="tooltip" id="treeTooltip"></div>
+      </section>
+
+      <!-- Detail Sub-Tabs -->
+      <div class="subtabs">
+        <div class="subtab active" data-sub="skills">Skills &amp; Support Priorities</div>
+        <div class="subtab" data-sub="gear">Gear &amp; Breakpoints</div>
+        <div class="subtab" data-sub="passives">Passive Order (#1–#123)</div>
+        <div class="subtab" data-sub="raw">Raw .build JSON</div>
+      </div>
+
+      <section class="subpanel active" id="sub-skills">
+        <div class="skills-grid" id="skillsGrid"></div>
+      </section>
+
+      <section class="subpanel" id="sub-gear">
+        <div class="gear-grid" id="gearGrid"></div>
+      </section>
+
+      <section class="subpanel" id="sub-passives">
+        <div style="margin-bottom:8px;display:flex;gap:8px;align-items:center;">
+          <input id="passiveSearch" type="text" placeholder="Filter passives by #number, name, Set I/II, DEX/INT/STR..." style="max-width:380px;" />
+          <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:5px;cursor:pointer;">
+            <input type="checkbox" id="notablesOnly" /> Notables / Jewels / Weapon Sets only
+          </label>
+        </div>
+        <table class="passive-table">
+          <thead>
+            <tr>
+              <th style="width:95px;">Order / Set</th>
+              <th style="width:190px;">Node</th>
+              <th>In-Game Hover Note &amp; 1.0 Stats</th>
+            </tr>
+          </thead>
+          <tbody id="passiveTbody"></tbody>
+        </table>
+      </section>
+
+      <section class="subpanel" id="sub-raw">
+        <pre class="raw-pre" id="rawPre"></pre>
+      </section>
+
+      <footer class="site-footer">
+        Free community tool built for <strong>Path of Exile 2 (v1.0.0 — Conquerors of Wraeclast)</strong> using GGG's official passive tree export. Not affiliated with or endorsed by Grinding Gear Games.
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Zero-CORS Offline & Static-Hosting Friendly 1.0.0 Data Bundles -->
+  <script src="data/tree_compact.js"></script>
+  <script src="data/gems_compact.js"></script>
+  <script src="engine.js"></script>
+  <script src="presets.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
